@@ -1,4 +1,18 @@
 config/home-assistant/
 config/zigbee2mqtt/log/
-store/coder/coder-logs/
 store/mariadb/
+
+# secrets / local env
+.env
+.env.save
+docker-run.sh
+
+# zigbee2mqtt runtime state, backups & migration logs (contain network keys)
+config/zigbee2mqtt/database.db
+config/zigbee2mqtt/state.json
+config/zigbee2mqtt/coordinator_backup.json
+config/zigbee2mqtt/configuration_backup_v*.yaml
+config/zigbee2mqtt/migration-*.log
+
+# code-server runtime data
+store/coder/
