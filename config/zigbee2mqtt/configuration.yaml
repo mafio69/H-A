@@ -6,7 +6,7 @@ mqtt:
   server: mqtt://localhost
 
 serial:
-  port: /dev/ttyZigbee
+  port: /dev/ttyUSB0
   adapter: zstack  # Dodajemy to, aby uciszyć błąd "No valid USB adapter found" w Z2M 2.0+
 
 advanced:

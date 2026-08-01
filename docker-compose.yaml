@@ -6,6 +6,7 @@ services:
     volumes:
       - ./config/home-assistant:/config
       - /etc/localtime:/etc/localtime:ro
+      - /run/dbus:/run/dbus:ro
     restart: unless-stopped
     network_mode: host
     privileged: true
@@ -13,7 +14,13 @@ services:
       - mariadb
       - zigbee2mqtt
       - eclipse-mosquitto
-
+  matter-server:
+    container_name: matter-server
+    image: ghcr.io/home-assistant-libs/python-matter-server:stable
+    restart: unless-stopped
+    network_mode: host
+    volumes:
+      - ./config/matter-server:/data
   # MariaDb
   mariadb:
     container_name: mariadb
@@ -50,7 +57,7 @@ services:
       - ./config/zigbee2mqtt:/app/data
       - /run/udev:/run/udev:ro 
     devices:
-      - /dev/serial/by-id/usb-ITead_Sonoff_Zigbee_3.0_USB_Dongle_Plus_828c470f3c98ec118e20a3d044d80d13-if00-port0:/dev/ttyZigbee
+      - /dev/serial/by-id/usb-ITead_Sonoff_Zigbee_3.0_USB_Dongle_Plus_828c470f3c98ec118e20a3d044d80d13-if00-port0:/dev/ttyUSB0
     privileged: true
 
   # Visual Studio code
@@ -66,3 +73,32 @@ services:
     ports:
       - "8443:8443"
     command: code-server --auth password --port 8443 --disable-telemetry /home/coder/project
+    # Wyoming Piper - Text-to-Speech (TTS)
+    # Wyoming Piper - Text-to-Speech (TTS)
+    # Wyoming Piper - Text-to-Speech (TTS)
+  wyoming-piper:
+    image: rhasspy/wyoming-piper:latest
+    container_name: wyoming-piper
+    restart: unless-stopped
+    ports:
+      - "10200:10200"
+    volumes:
+      - ./wyoming-data/piper:/data
+    command:
+      - --voice
+      - pl_PL-gosia-medium
+
+  # Wyoming Whisper - Speech-to-Text (STT)
+  wyoming-whisper:
+    image: rhasspy/wyoming-whisper:latest
+    container_name: wyoming-whisper
+    restart: unless-stopped
+    ports:
+      - "10300:10300"
+    volumes:
+      - ./wyoming-data/whisper:/data
+    command:
+      - --model
+      - small
+      - --language
+      - pl
