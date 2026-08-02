@@ -20,6 +20,7 @@ store/coder/
 
 # Wyoming models (large binaries, downloaded on demand)
 wyoming-data/
+config/matter-server/
 
 # compose backups / stray files
 docker-compose.yaml.bak*
@@ -29,4 +30,5 @@ docker-compose.yaml.bak*
 !.eslintrc.json
 !composer.json
 !package.json
-config/matter-server/
+
+
