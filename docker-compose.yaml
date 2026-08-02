@@ -8,6 +8,7 @@ services:
       - /etc/localtime:/etc/localtime:ro
       - /run/dbus:/run/dbus:ro
     restart: unless-stopped
+    user: "${LOCAL_USER}:${LOCAL_USER}"
     network_mode: host
     privileged: true
     depends_on:
@@ -18,6 +19,7 @@ services:
     container_name: matter-server
     image: ghcr.io/home-assistant-libs/python-matter-server:stable
     restart: unless-stopped
+    user: "${LOCAL_USER}:${LOCAL_USER}"
     network_mode: host
     volumes:
       - ./config/matter-server:/data
@@ -40,6 +42,7 @@ services:
     container_name: eclipse-mosquitto
     image: eclipse-mosquitto:latest
     restart: unless-stopped
+    user: "${LOCAL_USER}:${LOCAL_USER}"
     network_mode: host
     volumes:
       - ./config/mosquitto/mosquitto.conf:/mosquitto/config/mosquitto.conf
@@ -50,6 +53,7 @@ services:
     container_name: zigbee2mqtt
     image: koenkk/zigbee2mqtt:latest
     restart: unless-stopped
+    user: "${LOCAL_USER}:${LOCAL_USER}"
     network_mode: host
     environment:
       - TZ=Europe/Warsaw
@@ -65,6 +69,7 @@ services:
     container_name: vscode
     image: codercom/code-server:latest
     restart: unless-stopped
+    user: "${LOCAL_USER}:${LOCAL_USER}"
     environment:
       PASSWORD: "${VSCODE_PASSWORD}"
     volumes:
@@ -80,6 +85,7 @@ services:
     image: rhasspy/wyoming-piper:latest
     container_name: wyoming-piper
     restart: unless-stopped
+    user: "${LOCAL_USER}:${LOCAL_USER}"
     ports:
       - "10200:10200"
     volumes:
@@ -93,6 +99,7 @@ services:
     image: rhasspy/wyoming-whisper:latest
     container_name: wyoming-whisper
     restart: unless-stopped
+    user: "${LOCAL_USER}:${LOCAL_USER}"
     ports:
       - "10300:10300"
     volumes:
@@ -107,6 +114,7 @@ services:
     image: linuxserver/duplicati:latest
     container_name: duplicati
     restart: unless-stopped
+    user: "${LOCAL_USER}:${LOCAL_USER}"
     environment:
       - PUID=${LOCAL_USER}
       - PGID=${LOCAL_USER}

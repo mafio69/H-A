@@ -29,3 +29,4 @@ docker-compose.yaml.bak*
 !.eslintrc.json
 !composer.json
 !package.json
+config/matter-server/
