@@ -1,0 +1,447 @@
+matter-server  | [32m2026-08-02 07:05:34.536[0m (MainThread) [1;30mINFO[0m [34m[matter_server.server.stack][0m Initializing CHIP/Matter Logging...
+matter-server  | [32m2026-08-02 07:05:34.536[0m (MainThread) [1;30mINFO[0m [34m[matter_server.server.stack][0m Initializing CHIP/Matter Controller Stack...
+matter-server  | [1785654334.569119][1:1] CHIP:CTL: Setting attestation nonce to random value
+matter-server  | [1785654334.569351][1:1] CHIP:CTL: Setting CSR nonce to random value
+matter-server  | [1785654334.571460][1:1] CHIP:DL: ChipLinuxStorage::Init: Using KVS config file: /tmp/chip_kvs
+matter-server  | [1785654334.575585][1:1] CHIP:DL: Wrote settings to /tmp/chip_kvs
+matter-server  | [1785654334.575794][1:1] CHIP:DL: ChipLinuxStorage::Init: Using KVS config file: /data/chip_factory.ini
+matter-server  | [1785654334.575883][1:1] CHIP:DL: ChipLinuxStorage::Init: Using KVS config file: /data/chip_config.ini
+matter-server  | [1785654334.575911][1:1] CHIP:DL: ChipLinuxStorage::Init: Using KVS config file: /data/chip_counters.ini
+matter-server  | [1785654334.634347][1:1] CHIP:DL: Wrote settings to /data/chip_counters.ini
+matter-server  | [1785654334.634411][1:1] CHIP:DL: NVS set: chip-counters/reboot-count = 10 (0xA)
+matter-server  | [1785654334.634787][1:1] CHIP:DL: Got Ethernet interface: enp1s0
+matter-server  | [1785654334.635143][1:1] CHIP:DL: Found the primary Ethernet interface:enp1s0
+matter-server  | [1785654334.635510][1:1] CHIP:DL: Got WiFi interface: wlp2s0
+matter-server  | [1785654334.636788][1:1] CHIP:DL: Found the primary WiFi interface:wlp2s0
+matter-server  | [1785654334.636801][1:1] CHIP:PAF: WiFiPAF: WiFiPAFLayer::Init()
+matter-server  | [32m2026-08-02 07:05:34.636[0m (MainThread) [1;30mINFO[0m [34m[chip.storage][0m Initializing persistent storage from file: /data/chip.json
+matter-server  | [32m2026-08-02 07:05:34.637[0m (MainThread) [1;30mINFO[0m [34m[chip.storage][0m Loading configuration from /data/chip.json...
+matter-server  | [32m2026-08-02 07:05:34.741[0m (MainThread) [1;30mINFO[0m [34m[chip.CertificateAuthority][0m Loading certificate authorities from storage...
+matter-server  | [32m2026-08-02 07:05:34.742[0m (MainThread) [1;30mINFO[0m [34m[chip.CertificateAuthority][0m New CertificateAuthority at index 1
+matter-server  | [32m2026-08-02 07:05:34.742[0m (MainThread) [1;30mINFO[0m [34m[chip.CertificateAuthority][0m Loading fabric admins from storage...
+matter-server  | [32m2026-08-02 07:05:34.743[0m (MainThread) [1;30mINFO[0m [34m[chip.FabricAdmin][0m New FabricAdmin: FabricId: 0x0000000000000001, VendorId = 0xFFF1
+matter-server  | [32m2026-08-02 07:05:34.743[0m (MainThread) [1;30mINFO[0m [34m[matter_server.server.stack][0m CHIP Controller Stack initialized.
+matter-server  | [32m2026-08-02 07:05:34.743[0m (MainThread) [1;30mINFO[0m [34m[matter_server.server.server][0m Matter Server initialized
+matter-server  | [32m2026-08-02 07:05:34.743[0m (MainThread) [1;30mINFO[0m [34m[matter_server.server.server][0m Using 'None' as primary interface (for link-local addresses)
+matter-server  | [32m2026-08-02 07:05:34.748[0m (MainThread) [1;30mINFO[0m [34m[matter_server.server.server][0m Starting the Matter Server...
+matter-server  | [32m2026-08-02 07:05:34.761[0m (MainThread) [1;30mINFO[0m [34m[matter_server.server.helpers.paa_certificates][0m Skip fetching certificates (already fetched within the last 24h).
+matter-server  | [32m2026-08-02 07:05:34.761[0m (MainThread) [1;30mINFO[0m [34m[chip.FabricAdmin][0m Allocating new controller with CaIndex: 1, FabricId: 0x0000000000000001, NodeId: 0x000000000001B669, CatTags: []
+matter-server  | [32m2026-08-02 07:05:34.846[0m (Dummy-2) [1;30mCHIP_ERROR[0m [34m[chip.native.DIS][0m [31mFailed to advertise records: src/inet/UDPEndPointImplSockets.cpp:417: OS Error 0x02000065: Network is unreachable[0m
+matter-server  | [32m2026-08-02 07:05:34.847[0m (Dummy-2) [1;30mCHIP_ERROR[0m [34m[chip.native.DIS][0m [31mFailed to advertise records: src/inet/UDPEndPointImplSockets.cpp:417: OS Error 0x02000065: Network is unreachable[0m
+matter-server  | [32m2026-08-02 07:05:34.848[0m (Dummy-2) [1;30mCHIP_ERROR[0m [34m[chip.native.DIS][0m [31mFailed to advertise records: src/inet/UDPEndPointImplSockets.cpp:417: OS Error 0x02000065: Network is unreachable[0m
+matter-server  | [32m2026-08-02 07:05:34.849[0m (Dummy-2) [1;30mCHIP_ERROR[0m [34m[chip.native.DIS][0m [31mFailed to advertise records: src/inet/UDPEndPointImplSockets.cpp:417: OS Error 0x02000065: Network is unreachable[0m
+matter-server  | [32m2026-08-02 07:05:34.860[0m (MainThread) [1;30mINFO[0m [34m[matter_server.server.vendor_info][0m Loading vendor info from storage.
+matter-server  | [32m2026-08-02 07:05:34.865[0m (MainThread) [1;30mINFO[0m [34m[matter_server.server.vendor_info][0m Loaded 455 vendors from storage.
+matter-server  | [32m2026-08-02 07:05:34.866[0m (MainThread) [1;30mINFO[0m [34m[matter_server.server.vendor_info][0m Fetching the latest vendor info from DCL.
+matter-server  | [32m2026-08-02 07:05:36.005[0m (MainThread) [1;30mINFO[0m [34m[matter_server.server.vendor_info][0m Fetched 454 vendors from DCL.
+matter-server  | [32m2026-08-02 07:05:36.005[0m (MainThread) [1;30mINFO[0m [34m[matter_server.server.vendor_info][0m Saving vendor info to storage.
+matter-server  | [32m2026-08-02 07:05:36.018[0m (MainThread) [1;30mINFO[0m [34m[matter_server.server.device_controller][0m Loaded 0 nodes from stored configuration
+matter-server  | [32m2026-08-02 07:05:36.039[0m (MainThread) [1;30mINFO[0m [34m[matter_server.server.server][0m Matter Server successfully initialized.
+matter-server  | [32m2026-08-02 07:43:32.908[0m (MainThread) [1;30mINFO[0m [34m[matter_server.server.stack][0m Initializing CHIP/Matter Logging...
+matter-server  | [32m2026-08-02 07:43:32.908[0m (MainThread) [1;30mINFO[0m [34m[matter_server.server.stack][0m Initializing CHIP/Matter Controller Stack...
+matter-server  | [1785656613.034302][1:1] CHIP:CTL: Setting attestation nonce to random value
+matter-server  | [1785656613.039393][1:1] CHIP:CTL: Setting CSR nonce to random value
+matter-server  | [1785656613.056733][1:1] CHIP:DL: ChipLinuxStorage::Init: Using KVS config file: /tmp/chip_kvs
+matter-server  | [1785656613.057189][1:1] CHIP:DL: ChipLinuxStorage::Init: Using KVS config file: /data/chip_factory.ini
+matter-server  | [1785656613.060302][1:1] CHIP:DL: ChipLinuxStorage::Init: Using KVS config file: /data/chip_config.ini
+matter-server  | [1785656613.060519][1:1] CHIP:DL: ChipLinuxStorage::Init: Using KVS config file: /data/chip_counters.ini
+matter-server  | [1785656613.067558][1:1] CHIP:DL: Wrote settings to /data/chip_counters.ini
+matter-server  | [1785656613.067576][1:1] CHIP:DL: NVS set: chip-counters/reboot-count = 11 (0xB)
+matter-server  | [1785656613.067912][1:1] CHIP:DL: Got Ethernet interface: enp1s0
+matter-server  | [1785656613.068121][1:1] CHIP:DL: Found the primary Ethernet interface:enp1s0
+matter-server  | [1785656613.068324][1:1] CHIP:DL: Got WiFi interface: wlp2s0
+matter-server  | [1785656613.068969][1:1] CHIP:DL: Found the primary WiFi interface:wlp2s0
+home-assistant  | s6-rc: info: service s6rc-oneshot-runner: starting
+home-assistant  | s6-rc: info: service s6rc-oneshot-runner successfully started
+home-assistant  | s6-rc: info: service fix-attrs: starting
+home-assistant  | s6-rc: info: service fix-attrs successfully started
+home-assistant  | s6-rc: info: service legacy-cont-init: starting
+home-assistant  | s6-rc: info: service legacy-cont-init successfully started
+home-assistant  | s6-rc: info: service legacy-services: starting
+home-assistant  | services-up: info: copying legacy longrun home-assistant (no readiness notification)
+home-assistant  | s6-rc: info: service legacy-services successfully started
+home-assistant  | [33m2026-08-02 09:05:38.804 WARNING (SyncWorker_0) [homeassistant.loader] We found a custom integration matter_binding_helper which has not been tested by Home Assistant. This component might cause stability problems, be sure to disable it if you experience issues with Home Assistant[0m
+home-assistant  | [33m2026-08-02 09:05:38.805 WARNING (SyncWorker_0) [homeassistant.loader] We found a custom integration hacs which has not been tested by Home Assistant. This component might cause stability problems, be sure to disable it if you experience issues with Home Assistant[0m
+home-assistant  | [33m2026-08-02 09:05:38.957 WARNING (Recorder) [homeassistant.components.recorder.util] The system could not validate that the sqlite3 database at //config/home-assistant_v2.db was shutdown cleanly[0m
+home-assistant  | [33m2026-08-02 09:05:39.049 WARNING (Recorder) [homeassistant.components.recorder.util] Ended unfinished session (id=111 from 2026-08-02 07:04:14.977357)[0m
+home-assistant  | [33m2026-08-02 09:05:40.940 WARNING (ImportExecutor_0) [py.warnings] /usr/local/lib/python3.14/site-packages/rich/segment.py:547: SyntaxWarning: 'return' in a 'finally' block
+home-assistant  |   return
+home-assistant  | [0m
+home-assistant  | [33m2026-08-02 09:05:50.073 WARNING (MainThread) [tuya_device_handlers.type_information] Found invalid ENUM value `40` (<class 'str'>) for datapoint `temp_setting_quick_c` in product id `rsygyyeiyarl4urt`, expected one of `['85']`; please report this defect to Tuya support, or create a quirk at https://github.com/home-assistant-libs/tuya-device-handlers[0m
+home-assistant  | [31m2026-08-02 09:05:50.942 ERROR (MainThread) [homeassistant.components.binary_sensor] Platform tuya does not generate unique IDs. ID tuya.bfa6e41d4c495df7fcbntlpir already exists - ignoring binary_sensor.outdoor_pir_ruch[0m
+home-assistant  | [31m2026-08-02 09:05:50.942 ERROR (MainThread) [homeassistant.components.binary_sensor] Platform tuya does not generate unique IDs. ID tuya.bfa6e41d4c495df7fcbntltemper_alarm already exists - ignoring binary_sensor.outdoor_pir_tamper[0m
+home-assistant  | [31m2026-08-02 09:05:50.943 ERROR (MainThread) [homeassistant.components.event] Platform tuya does not generate unique IDs. ID tuya.bfa082cab5383c415dpbodswitch_mode1 already exists - ignoring event.pilot_4_button_1[0m
+wyoming-piper   | INFO:__main__:Ready
+wyoming-piper   | INFO:__main__:Ready
+vscode          | [2026-08-02T07:05:31.906Z] info  Wrote default config file to /home/coder/.config/code-server/config.yaml
+vscode          | [2026-08-02T07:05:32.318Z] info  code-server 4.126.0 2c06497ca93cab8ced876947c58e6b42be5a8210
+vscode          | [2026-08-02T07:05:32.320Z] info  Using user-data-dir /home/coder/.local/share/code-server
+vscode          | [2026-08-02T07:05:32.362Z] info  Using config file /home/coder/.config/code-server/config.yaml
+vscode          | [2026-08-02T07:05:32.365Z] info  HTTP server listening on http://0.0.0.0:8443/
+vscode           | [2026-08-02T07:05:32.366Z] info    - Authentication is enabled
+vscode           | [2026-08-02T07:05:32.366Z] info      - Using password from $PASSWORD
+vscode           | [2026-08-02T07:05:32.366Z] info    - Not serving HTTPS
+vscode           | [2026-08-02T07:05:32.366Z] info  Session server listening on /home/coder/.local/share/code-server/code-server-ipc.sock
+vscode           | [2026-08-02T07:43:31.683Z] info  code-server 4.126.0 2c06497ca93cab8ced876947c58e6b42be5a8210
+vscode           | [2026-08-02T07:43:31.706Z] info  Using user-data-dir /home/coder/.local/share/code-server
+vscode           | [2026-08-02T07:43:31.735Z] info  Using config file /home/coder/.config/code-server/config.yaml
+vscode           | [2026-08-02T07:43:31.736Z] info  HTTP server listening on http://0.0.0.0:8443/
+vscode           | [2026-08-02T07:43:31.736Z] info    - Authentication is enabled
+vscode           | [2026-08-02T07:43:31.736Z] info      - Using password from $PASSWORD
+vscode           | [2026-08-02T07:43:31.736Z] info    - Not serving HTTPS
+vscode           | [2026-08-02T07:43:31.736Z] info  Session server listening on /home/coder/.local/share/code-server/code-server-ipc.sock
+wyoming-whisper  | [2026-08-02 07:05:37.530] [ctranslate2] [thread 7] [warning] The compute type inferred from the saved model is float16, but the target device or backend do not support efficient float16 computation. The model weights have been automatically converted to use the float32 compute type instead.
+wyoming-whisper  | INFO:__main__:Ready
+wyoming-whisper  | [2026-08-02 07:43:39.379] [ctranslate2] [thread 6] [warning] The compute type inferred from the saved model is float16, but the target device or backend do not support efficient float16 computation. The model weights have been automatically converted to use the float32 compute type instead.
+wyoming-whisper  | INFO:__main__:Ready
+home-assistant  | [31m2026-08-02 09:05:50.943 ERROR (MainThread) [homeassistant.components.event] Platform tuya does not generate unique IDs. ID tuya.bfa082cab5383c415dpbodswitch_mode2 already exists - ignoring event.pilot_4_button_2[0m
+home-assistant   | [31m2026-08-02 09:05:50.943 ERROR (MainThread) [homeassistant.components.event] Platform tuya does not generate unique IDs. ID tuya.bfa082cab5383c415dpbodswitch_mode3 already exists - ignoring event.pilot_4_button_3[0m
+home-assistant   | [31m2026-08-02 09:05:50.943 ERROR (MainThread) [homeassistant.components.event] Platform tuya does not generate unique IDs. ID tuya.bfa082cab5383c415dpbodswitch_mode4 already exists - ignoring event.pilot_4_button_4[0m
+home-assistant   | [31m2026-08-02 09:05:50.944 ERROR (MainThread) [homeassistant.components.light] Platform tuya does not generate unique IDs. ID tuya.818311078cce4ee17d82switch_led already exists - ignoring light.lamp[0m
+home-assistant   | [31m2026-08-02 09:05:50.944 ERROR (MainThread) [homeassistant.components.light] Platform tuya does not generate unique IDs. ID tuya.bfecdbc167d2175517xbfyswitch_led already exists - ignoring light.light_1[0m
+eclipse-mosquitto  | 1785654331: Info: running mosquitto as user: mosquitto.
+eclipse-mosquitto  | 1785654331: mosquitto version 2.1.2 starting
+eclipse-mosquitto  | 1785654331: Config loaded from /mosquitto/config/mosquitto.conf.
+eclipse-mosquitto  | 1785654331: Bridge support available.
+eclipse-mosquitto  | 1785654331: Persistence support available.
+eclipse-mosquitto  | 1785654331: TLS support available.
+eclipse-mosquitto  | 1785654331: TLS-PSK support available.
+eclipse-mosquitto  | 1785654331: Websockets support available.
+eclipse-mosquitto  | 1785654331: Starting in local only mode. Connections will only be possible from clients running on this machine.
+eclipse-mosquitto  | 1785654331: Create a configuration file which defines a listener to allow remote access.
+eclipse-mosquitto  | 1785654331: For more details see https://mosquitto.org/documentation/authentication-methods/
+eclipse-mosquitto  | 1785654331: Opening ipv4 listen socket on port 1883.
+eclipse-mosquitto  | 1785654331: Opening ipv6 listen socket on port 1883.
+eclipse-mosquitto  | 1785654331: Opening http api listen socket on port 9883.
+eclipse-mosquitto  | 1785654331: Using http_dir /usr/share/mosquitto/dashboard
+eclipse-mosquitto  | 1785654331: mosquitto version 2.1.2 running
+eclipse-mosquitto  | 1785654333: New connection from ::1:53994 on port 1883.
+eclipse-mosquitto  | 1785654333: New client connected from ::1:53994 as mqttjs_f59bb0a9 (p4, c1, k60).
+eclipse-mosquitto  | 1785656609: Info: running mosquitto as user: mosquitto.
+eclipse-mosquitto  | 1785656609: mosquitto version 2.1.2 starting
+eclipse-mosquitto  | 1785656609: Config loaded from /mosquitto/config/mosquitto.conf.
+eclipse-mosquitto  | 1785656609: Bridge support available.
+eclipse-mosquitto  | 1785656609: Persistence support available.
+eclipse-mosquitto  | 1785656609: TLS support available.
+eclipse-mosquitto  | 1785656609: TLS-PSK support available.
+eclipse-mosquitto  | 1785656609: Websockets support available.
+eclipse-mosquitto  | 1785656609: Starting in local only mode. Connections will only be possible from clients running on this machine.
+eclipse-mosquitto  | 1785656609: Create a configuration file which defines a listener to allow remote access.
+eclipse-mosquitto  | 1785656609: For more details see https://mosquitto.org/documentation/authentication-methods/
+eclipse-mosquitto  | 1785656609: Opening ipv4 listen socket on port 1883.
+eclipse-mosquitto  | 1785656609: Opening ipv6 listen socket on port 1883.
+eclipse-mosquitto  | 1785656609: Opening http api listen socket on port 9883.
+eclipse-mosquitto  | 1785656609: Using http_dir /usr/share/mosquitto/dashboard
+eclipse-mosquitto  | 1785656609: mosquitto version 2.1.2 running
+eclipse-mosquitto  | 1785656616: New connection from ::1:60732 on port 1883.
+eclipse-mosquitto  | 1785656616: New client connected from ::1:60732 as mqttjs_ebad7efe (p4, c1, k60).
+matter-server      | [1785656613.068979][1:1] CHIP:PAF: WiFiPAF: WiFiPAFLayer::Init()
+matter-server      | [32m2026-08-02 07:43:33.069[0m (MainThread) [1;30mINFO[0m [34m[chip.storage][0m Initializing persistent storage from file: /data/chip.json
+matter-server      | [32m2026-08-02 07:43:33.069[0m (MainThread) [1;30mINFO[0m [34m[chip.storage][0m Loading configuration from /data/chip.json...
+matter-server      | [32m2026-08-02 07:43:33.182[0m (MainThread) [1;30mINFO[0m [34m[chip.CertificateAuthority][0m Loading certificate authorities from storage...
+matter-server      | [32m2026-08-02 07:43:33.182[0m (MainThread) [1;30mINFO[0m [34m[chip.CertificateAuthority][0m New CertificateAuthority at index 1
+matter-server      | [32m2026-08-02 07:43:33.225[0m (MainThread) [1;30mINFO[0m [34m[chip.CertificateAuthority][0m Loading fabric admins from storage...
+matter-server      | [32m2026-08-02 07:43:33.225[0m (MainThread) [1;30mINFO[0m [34m[chip.FabricAdmin][0m New FabricAdmin: FabricId: 0x0000000000000001, VendorId = 0xFFF1
+matter-server      | [32m2026-08-02 07:43:33.226[0m (MainThread) [1;30mINFO[0m [34m[matter_server.server.stack][0m CHIP Controller Stack initialized.
+matter-server      | [32m2026-08-02 07:43:33.226[0m (MainThread) [1;30mINFO[0m [34m[matter_server.server.server][0m Matter Server initialized
+matter-server      | [32m2026-08-02 07:43:33.226[0m (MainThread) [1;30mINFO[0m [34m[matter_server.server.server][0m Using 'None' as primary interface (for link-local addresses)
+matter-server      | [32m2026-08-02 07:43:33.234[0m (MainThread) [1;30mINFO[0m [34m[matter_server.server.server][0m Starting the Matter Server...
+matter-server      | [32m2026-08-02 07:43:33.291[0m (MainThread) [1;30mINFO[0m [34m[matter_server.server.helpers.paa_certificates][0m Skip fetching certificates (already fetched within the last 24h).
+matter-server      | [32m2026-08-02 07:43:33.292[0m (MainThread) [1;30mINFO[0m [34m[chip.FabricAdmin][0m Allocating new controller with CaIndex: 1, FabricId: 0x0000000000000001, NodeId: 0x000000000001B669, CatTags: []
+matter-server      | [32m2026-08-02 07:43:33.626[0m (Dummy-2) [1;30mCHIP_ERROR[0m [34m[chip.native.DIS][0m [31mFailed to advertise records: src/inet/UDPEndPointImplSockets.cpp:417: OS Error 0x02000065: Network is unreachable[0m
+matter-server      | [32m2026-08-02 07:43:33.628[0m (Dummy-2) [1;30mCHIP_ERROR[0m [34m[chip.native.DIS][0m [31mFailed to advertise records: src/inet/UDPEndPointImplSockets.cpp:417: OS Error 0x02000065: Network is unreachable[0m
+matter-server      | [32m2026-08-02 07:43:33.629[0m (Dummy-2) [1;30mCHIP_ERROR[0m [34m[chip.native.DIS][0m [31mFailed to advertise records: src/inet/UDPEndPointImplSockets.cpp:417: OS Error 0x02000065: Network is unreachable[0m
+matter-server      | [32m2026-08-02 07:43:33.630[0m (Dummy-2) [1;30mCHIP_ERROR[0m [34m[chip.native.DIS][0m [31mFailed to advertise records: src/inet/UDPEndPointImplSockets.cpp:417: OS Error 0x02000065: Network is unreachable[0m
+matter-server      | [32m2026-08-02 07:43:33.633[0m (Dummy-2) [1;30mCHIP_ERROR[0m [34m[chip.native.DL][0m [31mLong dispatch time: 340 ms, for event type 2[0m
+matter-server      | [32m2026-08-02 07:43:33.646[0m (MainThread) [1;30mINFO[0m [34m[matter_server.server.vendor_info][0m Loading vendor info from storage.
+matter-server      | [32m2026-08-02 07:43:33.653[0m (MainThread) [1;30mINFO[0m [34m[matter_server.server.vendor_info][0m Loaded 455 vendors from storage.
+matter-server      | [32m2026-08-02 07:43:33.653[0m (MainThread) [1;30mINFO[0m [34m[matter_server.server.vendor_info][0m Fetching the latest vendor info from DCL.
+matter-server      | [32m2026-08-02 07:43:34.883[0m (MainThread) [1;30mINFO[0m [34m[matter_server.server.vendor_info][0m Fetched 454 vendors from DCL.
+matter-server      | [32m2026-08-02 07:43:34.883[0m (MainThread) [1;30mINFO[0m [34m[matter_server.server.vendor_info][0m Saving vendor info to storage.
+matter-server      | [32m2026-08-02 07:43:34.887[0m (MainThread) [1;30mINFO[0m [34m[matter_server.server.device_controller][0m Loaded 0 nodes from stored configuration
+matter-server      | [32m2026-08-02 07:43:34.892[0m (MainThread) [1;30mINFO[0m [34m[matter_server.server.server][0m Matter Server successfully initialized.
+mariadb            | 2026-08-02 07:05:31+00:00 [Note] [Entrypoint]: Entrypoint script for MariaDB Server 1:12.3.2+maria~ubu2404 started.
+mariadb            | 2026-08-02 07:05:31+00:00 [Note] [Entrypoint]: MariaDB upgrade not required
+mariadb            | 2026-08-02  7:05:32 0 [Note] Starting MariaDB 12.3.2-MariaDB-ubu2404 source revision 9f98f82b14a9b939834281672b6d0cf965db69a3 server_uid yZuvVp+SoUVPDq9lELuZBYf3QU4= as process 1
+mariadb            | 2026-08-02  7:05:32 0 [Note] InnoDB: Compressed tables use zlib 1.3
+mariadb            | 2026-08-02  7:05:32 0 [Note] InnoDB: Number of transaction pools: 1
+mariadb            | 2026-08-02  7:05:32 0 [Note] InnoDB: Using crc32 + pclmulqdq instructions
+zigbee2mqtt        | Using '/app/data' as data directory
+zigbee2mqtt        | Starting Zigbee2MQTT without watchdog.
+zigbee2mqtt        | [2026-08-02 09:05:32] [32minfo[39m: 	z2m: Logging to console, file (filename: log.log)
+zigbee2mqtt        | [2026-08-02 09:05:32] [32minfo[39m: 	z2m: Starting Zigbee2MQTT version 2.12.1 (commit #aa909a8a62f76e2dd98ace3a172bca88ee56f5fe
+zigbee2mqtt        | )
+zigbee2mqtt        | [2026-08-02 09:05:32] [32minfo[39m: 	z2m: Starting zigbee-herdsman (10.6.1)
+zigbee2mqtt        | [2026-08-02 09:05:33] [32minfo[39m: 	zh:adapter:discovery: Matched adapter: {"path":"/dev/ttyUSB0","manufacturer":"ITead","serialNumber":"828c470f3c98ec118e20a3d044d80d13","pnpId":"usb-ITead_Sonoff_Zigbee_3.0_USB_Dongle_Plus_828c470f3c98ec118e20a3d044d80d13-if00-port0","vendorId":"10c4","productId":"ea60"} => zstack: 4
+zigbee2mqtt        | [2026-08-02 09:05:33] [32minfo[39m: 	zh:zstack:znp: Opening SerialPort with {"path":"/dev/ttyUSB0","baudRate":115200,"rtscts":false,"autoOpen":false}
+zigbee2mqtt        | [2026-08-02 09:05:33] [32minfo[39m: 	zh:zstack:znp: Serialport opened
+zigbee2mqtt        | [2026-08-02 09:05:33] [32minfo[39m: 	z2m: zigbee-herdsman started (resumed)
+zigbee2mqtt        | [2026-08-02 09:05:33] [32minfo[39m: 	z2m: Coordinator firmware version: '{"meta":{"maintrel":1,"majorrel":2,"minorrel":7,"product":1,"revision":20250321,"transportrev":2},"type":"ZStack3x0"}'
+zigbee2mqtt        | [2026-08-02 09:05:33] [32minfo[39m: 	z2m: Currently 0 devices are joined.
+zigbee2mqtt        | [2026-08-02 09:05:33] [32minfo[39m: 	z2m: Connecting to MQTT server at mqtt://localhost
+zigbee2mqtt        | [2026-08-02 09:05:33] [32minfo[39m: 	z2m: Connected to MQTT server
+zigbee2mqtt        | [2026-08-02 09:05:33] [32minfo[39m: 	z2m:mqtt: MQTT publish: topic 'zigbee2mqtt/bridge/state', payload '{"state":"online"}'
+zigbee2mqtt        | [2026-08-02 09:05:33] [32minfo[39m: 	z2m: Zigbee2MQTT started!
+home-assistant     | [31m2026-08-02 09:05:50.944 ERROR (MainThread) [homeassistant.components.light] Platform tuya does not generate unique IDs. ID tuya.bf463dfdfa1b632a72oy5uswitch_led already exists - ignoring light.light_2[0m
+home-assistant     | [31m2026-08-02 09:05:50.944 ERROR (MainThread) [homeassistant.components.light] Platform tuya does not generate unique IDs. ID tuya.bf5ff250f6b4f8dbbb3xrrswitch_led already exists - ignoring light.light_3[0m
+zigbee2mqtt        | [2026-08-02 09:05:38] [32minfo[39m: 	z2m:mqtt: MQTT publish: topic 'homeassistant/binary_sensor/1221051039810110150109113116116_0x00124b0024c6c0ae/connection_state/config', payload '{"default_entity_id":"binary_sensor.zigbee2mqtt_bridge_connection_state","device":{"hw_version":"ZStack3x0 20250321","identifiers":["zigbee2mqtt_bridge_0x00124b0024c6c0ae"],"manufacturer":"Zigbee2MQTT","model":"Bridge","name":"Zigbee2MQTT Bridge","sw_version":"2.12.1"},"device_class":"connectivity","entity_category":"diagnostic","name":"Connection state","object_id":"zigbee2mqtt_bridge_connection_state","origin":{"name":"Zigbee2MQTT","sw":"2.12.1","url":"https://www.zigbee2mqtt.io"},"payload_off":"offline","payload_on":"online","state_topic":"zigbee2mqtt/bridge/state","unique_id":"bridge_0x00124b0024c6c0ae_connection_state_zigbee2mqtt","value_template":"{{ value_json.state }}"}'
+zigbee2mqtt        | [2026-08-02 09:05:38] [32minfo[39m: 	z2m:mqtt: MQTT publish: topic 'homeassistant/binary_sensor/1221051039810110150109113116116_0x00124b0024c6c0ae/restart_required/config', payload '{"availability":[{"topic":"zigbee2mqtt/bridge/state","value_template":"{{ value_json.state }}"}],"availability_mode":"all","default_entity_id":"binary_sensor.zigbee2mqtt_bridge_restart_required","device":{"hw_version":"ZStack3x0 20250321","identifiers":["zigbee2mqtt_bridge_0x00124b0024c6c0ae"],"manufacturer":"Zigbee2MQTT","model":"Bridge","name":"Zigbee2MQTT Bridge","sw_version":"2.12.1"},"device_class":"problem","enabled_by_default":false,"entity_category":"diagnostic","name":"Restart required","object_id":"zigbee2mqtt_bridge_restart_required","origin":{"name":"Zigbee2MQTT","sw":"2.12.1","url":"https://www.zigbee2mqtt.io"},"payload_off":false,"payload_on":true,"state_topic":"zigbee2mqtt/bridge/info","unique_id":"bridge_0x00124b0024c6c0ae_restart_required_zigbee2mqtt","value_template":"{{ value_json.restart_required }}"}'
+zigbee2mqtt        | [2026-08-02 09:05:38] [32minfo[39m: 	z2m:mqtt: MQTT publish: topic 'homeassistant/button/1221051039810110150109113116116_0x00124b0024c6c0ae/restart/config', payload '{"availability":[{"topic":"zigbee2mqtt/bridge/state","value_template":"{{ value_json.state }}"}],"availability_mode":"all","command_topic":"zigbee2mqtt/bridge/request/restart","default_entity_id":"button.zigbee2mqtt_bridge_restart","device":{"hw_version":"ZStack3x0 20250321","identifiers":["zigbee2mqtt_bridge_0x00124b0024c6c0ae"],"manufacturer":"Zigbee2MQTT","model":"Bridge","name":"Zigbee2MQTT Bridge","sw_version":"2.12.1"},"device_class":"restart","name":"Restart","object_id":"zigbee2mqtt_bridge_restart","origin":{"name":"Zigbee2MQTT","sw":"2.12.1","url":"https://www.zigbee2mqtt.io"},"payload_press":"","unique_id":"bridge_0x00124b0024c6c0ae_restart_zigbee2mqtt"}'
+zigbee2mqtt        | [2026-08-02 09:05:38] [32minfo[39m: 	z2m:mqtt: MQTT publish: topic 'homeassistant/select/1221051039810110150109113116116_0x00124b0024c6c0ae/log_level/config', payload '{"availability":[{"topic":"zigbee2mqtt/bridge/state","value_template":"{{ value_json.state }}"}],"availability_mode":"all","command_template":"{\"options\": {\"advanced\": {\"log_level\": \"{{ value }}\" } } }","command_topic":"zigbee2mqtt/bridge/request/options","default_entity_id":"select.zigbee2mqtt_bridge_log_level","device":{"hw_version":"ZStack3x0 20250321","identifiers":["zigbee2mqtt_bridge_0x00124b0024c6c0ae"],"manufacturer":"Zigbee2MQTT","model":"Bridge","name":"Zigbee2MQTT Bridge","sw_version":"2.12.1"},"entity_category":"config","name":"Log level","object_id":"zigbee2mqtt_bridge_log_level","options":["error","warning","info","debug"],"origin":{"name":"Zigbee2MQTT","sw":"2.12.1","url":"https://www.zigbee2mqtt.io"},"state_topic":"zigbee2mqtt/bridge/info","unique_id":"bridge_0x00124b0024c6c0ae_log_level_zigbee2mqtt","value_template":"{{ value_json.log_level | lower }}"}'
+zigbee2mqtt        | [2026-08-02 09:05:38] [32minfo[39m: 	z2m:mqtt: MQTT publish: topic 'homeassistant/sensor/1221051039810110150109113116116_0x00124b0024c6c0ae/version/config', payload '{"availability":[{"topic":"zigbee2mqtt/bridge/state","value_template":"{{ value_json.state }}"}],"availability_mode":"all","default_entity_id":"sensor.zigbee2mqtt_bridge_version","device":{"hw_version":"ZStack3x0 20250321","identifiers":["zigbee2mqtt_bridge_0x00124b0024c6c0ae"],"manufacturer":"Zigbee2MQTT","model":"Bridge","name":"Zigbee2MQTT Bridge","sw_version":"2.12.1"},"entity_category":"diagnostic","icon":"mdi:zigbee","name":"Version","object_id":"zigbee2mqtt_bridge_version","origin":{"name":"Zigbee2MQTT","sw":"2.12.1","url":"https://www.zigbee2mqtt.io"},"state_topic":"zigbee2mqtt/bridge/info","unique_id":"bridge_0x00124b0024c6c0ae_version_zigbee2mqtt","value_template":"{{ value_json.version }}"}'
+zigbee2mqtt        | [2026-08-02 09:05:38] [32minfo[39m: 	z2m:mqtt: MQTT publish: topic 'homeassistant/sensor/1221051039810110150109113116116_0x00124b0024c6c0ae/coordinator_version/config', payload '{"availability":[{"topic":"zigbee2mqtt/bridge/state","value_template":"{{ value_json.state }}"}],"availability_mode":"all","default_entity_id":"sensor.zigbee2mqtt_bridge_coordinator_version","device":{"hw_version":"ZStack3x0 20250321","identifiers":["zigbee2mqtt_bridge_0x00124b0024c6c0ae"],"manufacturer":"Zigbee2MQTT","model":"Bridge","name":"Zigbee2MQTT Bridge","sw_version":"2.12.1"},"enabled_by_default":false,"entity_category":"diagnostic","icon":"mdi:chip","name":"Coordinator version","object_id":"zigbee2mqtt_bridge_coordinator_version","origin":{"name":"Zigbee2MQTT","sw":"2.12.1","url":"https://www.zigbee2mqtt.io"},"state_topic":"zigbee2mqtt/bridge/info","unique_id":"bridge_0x00124b0024c6c0ae_coordinator_version_zigbee2mqtt","value_template":"{{ value_json.coordinator.meta.revision }}"}'
+zigbee2mqtt        | [2026-08-02 09:05:38] [32minfo[39m: 	z2m:mqtt: MQTT publish: topic 'homeassistant/sensor/1221051039810110150109113116116_0x00124b0024c6c0ae/network_map/config', payload '{"availability":[{"topic":"zigbee2mqtt/bridge/state","value_template":"{{ value_json.state }}"}],"availability_mode":"all","default_entity_id":"sensor.zigbee2mqtt_bridge_network_map","device":{"hw_version":"ZStack3x0 20250321","identifiers":["zigbee2mqtt_bridge_0x00124b0024c6c0ae"],"manufacturer":"Zigbee2MQTT","model":"Bridge","name":"Zigbee2MQTT Bridge","sw_version":"2.12.1"},"enabled_by_default":false,"entity_category":"diagnostic","json_attributes_template":"{{ value_json.data.value | tojson }}","json_attributes_topic":"zigbee2mqtt/bridge/response/networkmap","name":"Network map","object_id":"zigbee2mqtt_bridge_network_map","origin":{"name":"Zigbee2MQTT","sw":"2.12.1","url":"https://www.zigbee2mqtt.io"},"state_topic":"zigbee2mqtt/bridge/response/networkmap","unique_id":"bridge_0x00124b0024c6c0ae_network_map_zigbee2mqtt","value_template":"{{ now().strftime('%Y-%m-%d %H:%M:%S') }}"}'
+zigbee2mqtt        | [2026-08-02 09:05:38] [32minfo[39m: 	z2m:mqtt: MQTT publish: topic 'homeassistant/switch/1221051039810110150109113116116_0x00124b0024c6c0ae/permit_join/config', payload '{"availability":[{"topic":"zigbee2mqtt/bridge/state","value_template":"{{ value_json.state }}"}],"availability_mode":"all","command_topic":"zigbee2mqtt/bridge/request/permit_join","default_entity_id":"switch.zigbee2mqtt_bridge_permit_join","device":{"hw_version":"ZStack3x0 20250321","identifiers":["zigbee2mqtt_bridge_0x00124b0024c6c0ae"],"manufacturer":"Zigbee2MQTT","model":"Bridge","name":"Zigbee2MQTT Bridge","sw_version":"2.12.1"},"icon":"mdi:human-greeting-proximity","name":"Permit join","object_id":"zigbee2mqtt_bridge_permit_join","origin":{"name":"Zigbee2MQTT","sw":"2.12.1","url":"https://www.zigbee2mqtt.io"},"payload_off":"{\"time\": 0}","payload_on":"{\"time\": 254}","state_off":"false","state_on":"true","state_topic":"zigbee2mqtt/bridge/info","unique_id":"bridge_0x00124b0024c6c0ae_permit_join_zigbee2mqtt","value_template":"{{ value_json.permit_join | lower }}"}'
+zigbee2mqtt        | [2026-08-02 09:15:33] [32minfo[39m: 	z2m:mqtt: MQTT publish: topic 'zigbee2mqtt/bridge/health', payload '{"response_time":1785654933639,"os":{"load_average":[0.2,0.38,0.52],"memory_used_mb":5570.59,"memory_percent":35.0847},"process":{"uptime_sec":602,"memory_used_mb":99.21,"memory_percent":0.6248},"mqtt":{"connected":true,"queued":0,"published":24,"received":0},"devices":{}}'
+zigbee2mqtt        | Using '/app/data' as data directory
+zigbee2mqtt        | Starting Zigbee2MQTT without watchdog.
+zigbee2mqtt        | [2026-08-02 09:43:32] [32minfo[39m: 	z2m: Logging to console, file (filename: log.log)
+zigbee2mqtt        | [2026-08-02 09:43:32] [32minfo[39m: 	z2m: Starting Zigbee2MQTT version 2.12.1 (commit #aa909a8a62f76e2dd98ace3a172bca88ee56f5fe
+zigbee2mqtt        | )
+zigbee2mqtt        | [2026-08-02 09:43:32] [32minfo[39m: 	z2m: Starting zigbee-herdsman (10.6.1)
+home-assistant     | [31m2026-08-02 09:05:50.944 ERROR (MainThread) [homeassistant.components.light] Platform tuya does not generate unique IDs. ID tuya.bf6905b7345eb7b8adx1j1switch_led already exists - ignoring light.outdoor[0m
+home-assistant     | [31m2026-08-02 09:05:50.944 ERROR (MainThread) [homeassistant.components.number] Platform tuya does not generate unique IDs. ID tuya.bff26b92e177232b45neaytemp_set already exists - ignoring number.czajnik_temperatura[0m
+home-assistant     | [31m2026-08-02 09:05:50.944 ERROR (MainThread) [homeassistant.components.number] Platform tuya does not generate unique IDs. ID tuya.bff26b92e177232b45neaytemp_set_f already exists - ignoring number.czajnik_temperatura_2[0m
+home-assistant     | [31m2026-08-02 09:05:50.944 ERROR (MainThread) [homeassistant.components.number] Platform tuya does not generate unique IDs. ID tuya.bff26b92e177232b45neaytemp_boiling_c already exists - ignoring number.czajnik_temperature_after_boiling[0m
+home-assistant     | [31m2026-08-02 09:05:50.945 ERROR (MainThread) [homeassistant.components.number] Platform tuya does not generate unique IDs. ID tuya.bff26b92e177232b45neaytemp_boiling_f already exists - ignoring number.czajnik_temperature_after_boiling_2[0m
+home-assistant     | [31m2026-08-02 09:05:50.945 ERROR (MainThread) [homeassistant.components.number] Platform tuya does not generate unique IDs. ID tuya.bff26b92e177232b45neaywarm_time already exists - ignoring number.czajnik_heat_preservation_time[0m
+home-assistant     | [31m2026-08-02 09:05:50.945 ERROR (MainThread) [homeassistant.components.select] Platform tuya does not generate unique IDs. ID tuya.bfe730e72f5fff7b81leoxrelay_status already exists - ignoring select.video_power_on_behavior[0m
+home-assistant     | [31m2026-08-02 09:05:50.945 ERROR (MainThread) [homeassistant.components.select] Platform tuya does not generate unique IDs. ID tuya.bfe730e72f5fff7b81leoxlight_mode already exists - ignoring select.video_indicator_light_mode[0m
+home-assistant     | [31m2026-08-02 09:05:50.945 ERROR (MainThread) [homeassistant.components.select] Platform tuya does not generate unique IDs. ID tuya.bf73d82bd38a4f78fewwcvrelay_status already exists - ignoring select.game_station_power_on_behavior[0m
+home-assistant     | [31m2026-08-02 09:05:50.945 ERROR (MainThread) [homeassistant.components.select] Platform tuya does not generate unique IDs. ID tuya.bf73d82bd38a4f78fewwcvlight_mode already exists - ignoring select.game_station_indicator_light_mode[0m
+home-assistant     | [31m2026-08-02 09:05:50.945 ERROR (MainThread) [homeassistant.components.select] Platform tuya does not generate unique IDs. ID tuya.bff26b92e177232b45neaytemp_setting_quick_c already exists - ignoring select.czajnik_quick_heat_temperature[0m
+home-assistant     | [31m2026-08-02 09:05:50.945 ERROR (MainThread) [homeassistant.components.select] Platform tuya does not generate unique IDs. ID tuya.bff26b92e177232b45neaywork_type already exists - ignoring select.czajnik_work_mode[0m
+home-assistant     | [31m2026-08-02 09:05:50.946 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.70338414807d3a03d60dcur_current already exists - ignoring sensor.common_bed_natezenie_pradu[0m
+home-assistant     | [31m2026-08-02 09:05:50.946 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.70338414807d3a03d60dcur_power already exists - ignoring sensor.common_bed_moc[0m
+home-assistant     | [31m2026-08-02 09:05:50.946 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.70338414807d3a03d60dcur_voltage already exists - ignoring sensor.common_bed_napiecie[0m
+mariadb            | 2026-08-02  7:05:32 0 [Note] mariadbd: O_TMPFILE is not supported on /tmp (disabling future attempts)
+mariadb            | 2026-08-02  7:05:32 0 [Warning] mariadbd: io_uring_queue_init() failed with EPERM: sysctl kernel.io_uring_disabled has the value 2, or 1 and the user of the process is not a member of sysctl kernel.io_uring_group. (see man 2 io_uring_setup).
+mariadb            | create_uring failed: falling back to libaio
+home-assistant     | [31m2026-08-02 09:05:50.946 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.70338414807d3a03d60dadd_ele already exists - ignoring sensor.common_bed_total_energy[0m
+home-assistant     | [31m2026-08-02 09:05:50.946 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.22301378c4dd573a2b61cur_current already exists - ignoring sensor.new_komp_natezenie_pradu[0m
+home-assistant     | [31m2026-08-02 09:05:50.946 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.22301378c4dd573a2b61cur_power already exists - ignoring sensor.new_komp_moc[0m
+home-assistant     | [31m2026-08-02 09:05:50.946 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.22301378c4dd573a2b61cur_voltage already exists - ignoring sensor.new_komp_napiecie[0m
+home-assistant     | [31m2026-08-02 09:05:50.947 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.22301378c4dd573a2b61add_ele already exists - ignoring sensor.new_komp_total_energy[0m
+home-assistant     | [31m2026-08-02 09:05:50.947 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.bf4a4f888198dc4078e0n9bright_state already exists - ignoring sensor.lightsensor_luminosity[0m
+home-assistant     | [31m2026-08-02 09:05:50.947 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.bf4a4f888198dc4078e0n9bright_value already exists - ignoring sensor.lightsensor_natezenie_oswietlenia[0m
+home-assistant     | [31m2026-08-02 09:05:50.947 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.bfa6e41d4c495df7fcbntlbattery_percentage already exists - ignoring sensor.outdoor_pir_bateria[0m
+home-assistant     | [31m2026-08-02 09:05:50.947 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.bfe730e72f5fff7b81leoxcur_current already exists - ignoring sensor.video_natezenie_pradu[0m
+home-assistant     | [31m2026-08-02 09:05:50.947 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.bfe730e72f5fff7b81leoxcur_power already exists - ignoring sensor.video_moc[0m
+home-assistant     | [31m2026-08-02 09:05:50.947 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.bfe730e72f5fff7b81leoxcur_voltage already exists - ignoring sensor.video_napiecie[0m
+home-assistant     | [31m2026-08-02 09:05:50.947 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.bfe730e72f5fff7b81leoxadd_ele already exists - ignoring sensor.salon_litlle_total_energy[0m
+home-assistant     | [31m2026-08-02 09:05:50.947 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.bfa082cab5383c415dpbodbattery_percentage already exists - ignoring sensor.pilot_4_bateria[0m
+home-assistant     | [31m2026-08-02 09:05:50.947 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.bf73d82bd38a4f78fewwcvcur_current already exists - ignoring sensor.game_station_natezenie_pradu[0m
+home-assistant     | [31m2026-08-02 09:05:50.947 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.bf73d82bd38a4f78fewwcvcur_power already exists - ignoring sensor.game_station_moc[0m
+home-assistant     | [31m2026-08-02 09:05:50.947 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.bf73d82bd38a4f78fewwcvcur_voltage already exists - ignoring sensor.game_station_napiecie[0m
+home-assistant     | [31m2026-08-02 09:05:50.947 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.bf73d82bd38a4f78fewwcvadd_ele already exists - ignoring sensor.game_station_total_energy[0m
+home-assistant     | [31m2026-08-02 09:05:50.947 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.bff26b92e177232b45neaytemp_current already exists - ignoring sensor.czajnik_current_temperature[0m
+home-assistant     | [31m2026-08-02 09:05:50.947 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.bff26b92e177232b45neaytemp_current_f already exists - ignoring sensor.czajnik_current_temperature_2[0m
+home-assistant     | [31m2026-08-02 09:05:50.947 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.bff26b92e177232b45neaystatus already exists - ignoring sensor.czajnik_status[0m
+mariadb            | 2026-08-02  7:05:32 0 [Note] InnoDB: Using Linux native AIO
+mariadb            | 2026-08-02  7:05:32 0 [Note] InnoDB: innodb_buffer_pool_size_max=8388608m, innodb_buffer_pool_size=128m
+mariadb            | 2026-08-02  7:05:32 0 [Note] InnoDB: Completed initialization of buffer pool
+mariadb            | 2026-08-02  7:05:32 0 [Note] InnoDB: File system buffers for log disabled (block size=4096 bytes)
+mariadb            | 2026-08-02  7:05:32 0 [Note] InnoDB: End of log at LSN=45450
+mariadb            | 2026-08-02  7:05:32 0 [Note] InnoDB: Opened 3 undo tablespaces
+mariadb            | 2026-08-02  7:05:32 0 [Note] InnoDB: 128 rollback segments in 3 undo tablespaces are active.
+mariadb            | 2026-08-02  7:05:32 0 [Note] InnoDB: Setting file './ibtmp1' size to 12.000MiB. Physically writing the file full; Please wait ...
+mariadb            | 2026-08-02  7:05:32 0 [Note] InnoDB: File './ibtmp1' size is now 12.000MiB.
+mariadb            | 2026-08-02  7:05:32 0 [Note] InnoDB: log sequence number 45450; transaction id 15
+mariadb            | 2026-08-02  7:05:32 0 [Note] Plugin 'FEEDBACK' is disabled.
+mariadb            | 2026-08-02  7:05:32 0 [Note] Plugin 'wsrep-provider' is disabled.
+mariadb            | 2026-08-02  7:05:32 0 [Note] InnoDB: Loading buffer pool(s) from /var/lib/mysql/ib_buffer_pool
+mariadb            | 2026-08-02  7:05:32 0 [Note] InnoDB: Buffer pool(s) load completed at 260802  7:05:32
+mariadb            | 2026-08-02  7:05:34 0 [Note] Server socket created on IP: '0.0.0.0', port: '3306'.
+mariadb            | 2026-08-02  7:05:34 0 [Note] Server socket created on IP: '::', port: '3306'.
+mariadb            | 2026-08-02  7:05:34 0 [Note] mariadbd: Event Scheduler: Loaded 0 events
+mariadb            | 2026-08-02  7:05:34 0 [Note] mariadbd: ready for connections.
+mariadb            | Version: '12.3.2-MariaDB-ubu2404'  socket: '/run/mysqld/mysqld.sock'  port: 3306  mariadb.org binary distribution
+mariadb            | 2026-08-02 07:43:29+00:00 [Note] [Entrypoint]: Entrypoint script for MariaDB Server 1:12.3.2+maria~ubu2404 started.
+mariadb            | 2026-08-02 07:43:30+00:00 [Note] [Entrypoint]: MariaDB upgrade not required
+duplicati          | [migrations] started
+zigbee2mqtt        | [2026-08-02 09:43:32] [32minfo[39m: 	zh:adapter:discovery: Matched adapter: {"path":"/dev/ttyUSB0","manufacturer":"ITead","serialNumber":"828c470f3c98ec118e20a3d044d80d13","pnpId":"usb-ITead_Sonoff_Zigbee_3.0_USB_Dongle_Plus_828c470f3c98ec118e20a3d044d80d13-if00-port0","vendorId":"10c4","productId":"ea60"} => zstack: 4
+mariadb            | 2026-08-02  7:43:30 0 [Note] Starting MariaDB 12.3.2-MariaDB-ubu2404 source revision 9f98f82b14a9b939834281672b6d0cf965db69a3 server_uid 37KqrCsABxD+7EyOK0ZOO9PfncU= as process 1
+mariadb            | 2026-08-02  7:43:30 0 [Note] InnoDB: Compressed tables use zlib 1.3
+mariadb            | 2026-08-02  7:43:30 0 [Note] InnoDB: Number of transaction pools: 1
+mariadb            | 2026-08-02  7:43:30 0 [Note] InnoDB: Using crc32 + pclmulqdq instructions
+mariadb            | 2026-08-02  7:43:30 0 [Note] mariadbd: O_TMPFILE is not supported on /tmp (disabling future attempts)
+mariadb            | 2026-08-02  7:43:30 0 [Warning] mariadbd: io_uring_queue_init() failed with EPERM: sysctl kernel.io_uring_disabled has the value 2, or 1 and the user of the process is not a member of sysctl kernel.io_uring_group. (see man 2 io_uring_setup).
+mariadb            | create_uring failed: falling back to libaio
+mariadb            | 2026-08-02  7:43:30 0 [Note] InnoDB: Using Linux native AIO
+mariadb            | 2026-08-02  7:43:30 0 [Note] InnoDB: innodb_buffer_pool_size_max=8388608m, innodb_buffer_pool_size=128m
+mariadb            | 2026-08-02  7:43:30 0 [Note] InnoDB: Completed initialization of buffer pool
+duplicati          | [migrations] no migrations found
+duplicati          | ───────────────────────────────────────
+duplicati          | 
+duplicati          |       ██╗     ███████╗██╗ ██████╗
+mariadb            | 2026-08-02  7:43:30 0 [Note] InnoDB: File system buffers for log disabled (block size=4096 bytes)
+home-assistant     | [31m2026-08-02 09:05:50.949 ERROR (MainThread) [homeassistant.components.switch] Platform tuya does not generate unique IDs. ID tuya.70338414807d3a03d60dswitch_1 already exists - ignoring switch.common_bed_socket_1[0m
+home-assistant     | [31m2026-08-02 09:05:50.949 ERROR (MainThread) [homeassistant.components.switch] Platform tuya does not generate unique IDs. ID tuya.22301378c4dd573a2b61switch_1 already exists - ignoring switch.new_komp_socket_1[0m
+mariadb            | 2026-08-02  7:43:30 0 [Note] InnoDB: End of log at LSN=45450
+duplicati          |       ██║     ██╔════╝██║██╔═══██╗
+mariadb            | 2026-08-02  7:43:30 0 [Note] InnoDB: Opened 3 undo tablespaces
+zigbee2mqtt        | [2026-08-02 09:43:32] [32minfo[39m: 	zh:zstack:znp: Opening SerialPort with {"path":"/dev/ttyUSB0","baudRate":115200,"rtscts":false,"autoOpen":false}
+zigbee2mqtt        | [2026-08-02 09:43:32] [32minfo[39m: 	zh:zstack:znp: Serialport opened
+zigbee2mqtt        | [2026-08-02 09:43:36] [32minfo[39m: 	z2m: zigbee-herdsman started (resumed)
+zigbee2mqtt        | [2026-08-02 09:43:36] [32minfo[39m: 	z2m: Coordinator firmware version: '{"meta":{"maintrel":1,"majorrel":2,"minorrel":7,"product":1,"revision":20250321,"transportrev":2},"type":"ZStack3x0"}'
+zigbee2mqtt        | [2026-08-02 09:43:36] [32minfo[39m: 	z2m: Currently 0 devices are joined.
+zigbee2mqtt        | [2026-08-02 09:43:36] [32minfo[39m: 	z2m: Connecting to MQTT server at mqtt://localhost
+zigbee2mqtt        | [2026-08-02 09:43:36] [32minfo[39m: 	z2m: Connected to MQTT server
+zigbee2mqtt        | [2026-08-02 09:43:36] [32minfo[39m: 	z2m:mqtt: MQTT publish: topic 'zigbee2mqtt/bridge/state', payload '{"state":"online"}'
+zigbee2mqtt        | [2026-08-02 09:43:36] [32minfo[39m: 	z2m: Zigbee2MQTT started!
+zigbee2mqtt        | [2026-08-02 09:43:41] [32minfo[39m: 	z2m:mqtt: MQTT publish: topic 'homeassistant/binary_sensor/1221051039810110150109113116116_0x00124b0024c6c0ae/connection_state/config', payload '{"default_entity_id":"binary_sensor.zigbee2mqtt_bridge_connection_state","device":{"hw_version":"ZStack3x0 20250321","identifiers":["zigbee2mqtt_bridge_0x00124b0024c6c0ae"],"manufacturer":"Zigbee2MQTT","model":"Bridge","name":"Zigbee2MQTT Bridge","sw_version":"2.12.1"},"device_class":"connectivity","entity_category":"diagnostic","name":"Connection state","object_id":"zigbee2mqtt_bridge_connection_state","origin":{"name":"Zigbee2MQTT","sw":"2.12.1","url":"https://www.zigbee2mqtt.io"},"payload_off":"offline","payload_on":"online","state_topic":"zigbee2mqtt/bridge/state","unique_id":"bridge_0x00124b0024c6c0ae_connection_state_zigbee2mqtt","value_template":"{{ value_json.state }}"}'
+home-assistant     | [31m2026-08-02 09:05:50.949 ERROR (MainThread) [homeassistant.components.switch] Platform tuya does not generate unique IDs. ID tuya.bfe730e72f5fff7b81leoxchild_lock already exists - ignoring switch.video_blokada_przed_dziecmi[0m
+home-assistant     | [31m2026-08-02 09:05:50.949 ERROR (MainThread) [homeassistant.components.switch] Platform tuya does not generate unique IDs. ID tuya.bfe730e72f5fff7b81leoxswitch_1 already exists - ignoring switch.video_socket_1[0m
+home-assistant     | [31m2026-08-02 09:05:50.949 ERROR (MainThread) [homeassistant.components.switch] Platform tuya does not generate unique IDs. ID tuya.bf73d82bd38a4f78fewwcvchild_lock already exists - ignoring switch.game_station_blokada_przed_dziecmi[0m
+home-assistant     | [31m2026-08-02 09:05:50.949 ERROR (MainThread) [homeassistant.components.switch] Platform tuya does not generate unique IDs. ID tuya.bf73d82bd38a4f78fewwcvswitch_1 already exists - ignoring switch.game_station_socket_1[0m
+home-assistant     | [31m2026-08-02 09:05:50.949 ERROR (MainThread) [homeassistant.components.switch] Platform tuya does not generate unique IDs. ID tuya.bff26b92e177232b45neaystart already exists - ignoring switch.czajnik_start[0m
+home-assistant     | [31m2026-08-02 09:05:50.949 ERROR (MainThread) [homeassistant.components.switch] Platform tuya does not generate unique IDs. ID tuya.bff26b92e177232b45neaywarm already exists - ignoring switch.czajnik_heat_preservation[0m
+zigbee2mqtt        | [2026-08-02 09:43:41] [32minfo[39m: 	z2m:mqtt: MQTT publish: topic 'homeassistant/binary_sensor/1221051039810110150109113116116_0x00124b0024c6c0ae/restart_required/config', payload '{"availability":[{"topic":"zigbee2mqtt/bridge/state","value_template":"{{ value_json.state }}"}],"availability_mode":"all","default_entity_id":"binary_sensor.zigbee2mqtt_bridge_restart_required","device":{"hw_version":"ZStack3x0 20250321","identifiers":["zigbee2mqtt_bridge_0x00124b0024c6c0ae"],"manufacturer":"Zigbee2MQTT","model":"Bridge","name":"Zigbee2MQTT Bridge","sw_version":"2.12.1"},"device_class":"problem","enabled_by_default":false,"entity_category":"diagnostic","name":"Restart required","object_id":"zigbee2mqtt_bridge_restart_required","origin":{"name":"Zigbee2MQTT","sw":"2.12.1","url":"https://www.zigbee2mqtt.io"},"payload_off":false,"payload_on":true,"state_topic":"zigbee2mqtt/bridge/info","unique_id":"bridge_0x00124b0024c6c0ae_restart_required_zigbee2mqtt","value_template":"{{ value_json.restart_required }}"}'
+home-assistant     | [31m2026-08-02 09:05:51.039 ERROR (MainThread) [homeassistant.components.scene] Platform tuya does not generate unique IDs. ID tysJYCXWCwfwIZclY2P already exists - ignoring scene.lights_off[0m
+home-assistant     | [31m2026-08-02 09:05:51.039 ERROR (MainThread) [homeassistant.components.scene] Platform tuya does not generate unique IDs. ID tys9uP6FNWsVbA305LY already exists - ignoring scene.hot_water[0m
+home-assistant     | [31m2026-08-02 09:05:51.039 ERROR (MainThread) [homeassistant.components.scene] Platform tuya does not generate unique IDs. ID tysyA7kYA5EF8HIlDrD already exists - ignoring scene.return[0m
+home-assistant     | [31m2026-08-02 09:05:51.039 ERROR (MainThread) [homeassistant.components.scene] Platform tuya does not generate unique IDs. ID tysUhiVX2B27PaOkxz7 already exists - ignoring scene.exit[0m
+home-assistant     | [31m2026-08-02 09:05:51.039 ERROR (MainThread) [homeassistant.components.scene] Platform tuya does not generate unique IDs. ID tysMrnRsSMAAd89JKYc already exists - ignoring scene.light_on[0m
+home-assistant     | [31m2026-08-02 09:05:51.039 ERROR (MainThread) [homeassistant.components.scene] Platform tuya does not generate unique IDs. ID tysPAfGIULc3MbeZ3c8 already exists - ignoring scene.turn_off_all_lights[0m
+home-assistant     | [31m2026-08-02 09:05:51.040 ERROR (MainThread) [homeassistant.components.scene] Platform tuya does not generate unique IDs. ID tysl0ZdgcwL9ESVnRQ0 already exists - ignoring scene.small_lights_off[0m
+home-assistant     | [31m2026-08-02 09:05:51.040 ERROR (MainThread) [homeassistant.components.scene] Platform tuya does not generate unique IDs. ID tysErXO0s5zaQaTp7qE already exists - ignoring scene.back_to[0m
+home-assistant     | [31m2026-08-02 09:05:51.040 ERROR (MainThread) [homeassistant.components.scene] Platform tuya does not generate unique IDs. ID tys22honcgaKogZ5Sf7 already exists - ignoring scene.game_stations_on[0m
+home-assistant     | [31m2026-08-02 09:05:51.040 ERROR (MainThread) [homeassistant.components.scene] Platform tuya does not generate unique IDs. ID tys8iSZhrGWV87WA2Lc already exists - ignoring scene.main_lights_off[0m
+home-assistant     | [31m2026-08-02 09:05:51.040 ERROR (MainThread) [homeassistant.components.scene] Platform tuya does not generate unique IDs. ID tysKL8dW1c4OdwoIwYR already exists - ignoring scene.main_lights_on[0m
+home-assistant     | [31m2026-08-02 09:05:51.040 ERROR (MainThread) [homeassistant.components.scene] Platform tuya does not generate unique IDs. ID tysrRMOIGQ3VAbTW4Ex already exists - ignoring scene.all_off[0m
+home-assistant     | [31m2026-08-02 09:05:51.040 ERROR (MainThread) [homeassistant.components.scene] Platform tuya does not generate unique IDs. ID tysS8JR0A4jzJ8kCqhr already exists - ignoring scene.timer_start[0m
+duplicati          |       ██║     ███████╗██║██║   ██║
+duplicati          |       ██║     ╚════██║██║██║   ██║
+duplicati          |       ███████╗███████║██║╚██████╔╝
+duplicati          |       ╚══════╝╚══════╝╚═╝ ╚═════╝
+duplicati          | 
+duplicati          |    Brought to you by linuxserver.io
+duplicati          | ───────────────────────────────────────
+duplicati          | 
+duplicati          | To support LSIO projects visit:
+duplicati          | https://www.linuxserver.io/donate/
+duplicati          | 
+duplicati          | ───────────────────────────────────────
+duplicati          | GID/UID
+duplicati          | ───────────────────────────────────────
+duplicati          | 
+duplicati          | User UID:    1000
+duplicati          | User GID:    1000
+duplicati          | ───────────────────────────────────────
+duplicati          | Linuxserver.io version: v2.3.0.4_stable_2026-07-09-ls303
+mariadb            | 2026-08-02  7:43:30 0 [Note] InnoDB: 128 rollback segments in 3 undo tablespaces are active.
+mariadb            | 2026-08-02  7:43:30 0 [Note] InnoDB: Removed temporary tablespace data file: "./ibtmp1"
+mariadb            | 2026-08-02  7:43:30 0 [Note] InnoDB: Setting file './ibtmp1' size to 12.000MiB. Physically writing the file full; Please wait ...
+mariadb            | 2026-08-02  7:43:30 0 [Note] InnoDB: File './ibtmp1' size is now 12.000MiB.
+mariadb            | 2026-08-02  7:43:30 0 [Note] InnoDB: log sequence number 45450; transaction id 15
+mariadb            | 2026-08-02  7:43:30 0 [Note] InnoDB: Loading buffer pool(s) from /var/lib/mysql/ib_buffer_pool
+mariadb            | 2026-08-02  7:43:30 0 [Note] Plugin 'FEEDBACK' is disabled.
+mariadb            | 2026-08-02  7:43:30 0 [Note] Plugin 'wsrep-provider' is disabled.
+mariadb            | 2026-08-02  7:43:30 0 [Note] Recovering after a crash using tc.log
+mariadb            | 2026-08-02  7:43:30 0 [Note] Starting table crash recovery...
+mariadb            | 2026-08-02  7:43:30 0 [Note] Crash table recovery finished.
+mariadb            | 2026-08-02  7:43:30 0 [Note] InnoDB: Buffer pool(s) load completed at 260802  7:43:30
+mariadb            | 2026-08-02  7:43:32 0 [Note] Server socket created on IP: '0.0.0.0', port: '3306'.
+mariadb            | 2026-08-02  7:43:32 0 [Note] Server socket created on IP: '::', port: '3306'.
+mariadb            | 2026-08-02  7:43:32 0 [Note] mariadbd: Event Scheduler: Loaded 0 events
+mariadb            | 2026-08-02  7:43:32 0 [Note] mariadbd: ready for connections.
+mariadb            | Version: '12.3.2-MariaDB-ubu2404'  socket: '/run/mysqld/mysqld.sock'  port: 3306  mariadb.org binary distribution
+home-assistant     | [31m2026-08-02 09:05:51.040 ERROR (MainThread) [homeassistant.components.scene] Platform tuya does not generate unique IDs. ID tysrdafnJVPATcycWao already exists - ignoring scene.games_station_off[0m
+duplicati          | Build-date: 2026-08-01T06:20:50+00:00
+home-assistant     | [33m2026-08-02 09:10:51.045 WARNING (MainThread) [homeassistant.bootstrap] Setup timed out for bootstrap waiting on {<Task pending name='Task-169' coro=<schedule_initial_telemetry() running at /config/custom_components/matter_binding_helper/telemetry.py:413> wait_for=<Future pending cb=[Task.task_wakeup()]> cb=[set.remove()]>} - moving forward[0m
+duplicati          | ───────────────────────────────────────
+duplicati          |     
+duplicati          | ***      Missing encryption key, unable to encrypt your settings database     ***
+duplicati          | *** Please set a value for SETTINGS_ENCRYPTION_KEY and recreate the container ***
+home-assistant     | [33m2026-08-02 09:11:06.062 WARNING (MainThread) [homeassistant.core] Something is blocking Home Assistant from wrapping up the start up phase. We're going to continue anyway. Please report the following info at https://github.com/home-assistant/core/issues: event, air_quality, tuya.switch, humidifier, scene, image, energy, moisture, valve, tuya.button, intent, tuya.fan, zone, history, homeassistant, homeassistant_alerts, tuya.humidifier, tuya.light, matter.select, counter, config, datetime, apple_tv.binary_sensor, matter.vacuum, siren, matter.climate, hacs.update, matter, lock, date, xiaomi_ble.sensor, mobile_app, script, matter.lock, labs, vacuum, dhcp, device_automation, brands, input_select, homeassistant.scene, my, geo_location, google_generative_ai_conversation.ai_task, tuya.climate, websocket_api, mobile_app.binary_sensor, battery, wyoming, ai_task, usage_prediction, hacs.switch, google_translate.tts, logbook, trace, persistent_notification, input_number, thread, apple_tv.media_player, sun, sun.sensor, matter.binary_sensor, update, google_translate, tuya, google_generative_ai_conversation.tts, tag, tts, auth, alarm_control_panel, apple_tv, schedule, infrared, wyoming.stt, radio_frequency, cloud, matter.number, tuya.cover, repairs, search, sun.binary_sensor, cast.media_player, occupancy, tuya.number, time, camera, shopping_list.todo, input_datetime, input_boolean, matter.light, select, timer, media_player, stt, media_source, backup.event, automation, onboarding, open_meteo.weather, sensor, matter.water_heater, matter.switch, image_upload, xiaomi_ble, xiaomi_ble.binary_sensor, stream, google_generative_ai_conversation.stt, cover, tuya.alarm_control_panel, matter_binding_helper, matter_binding_helper.sensor, network, assist_satellite, humidity, system_health, web_rtc, analytics, ssdp, door, http, apple_tv.remote, diagnostics, system_log, cast, google_generative_ai_conversation, lovelace, fan, default_config, energy.sensor, tuya.vacuum, open_meteo, zeroconf, climate, matter.cover, switch, garage_door, frontend, recorder, tuya.event, file_upload, hardware, gate, matter.sensor, text, tuya.camera, matter.siren, image_processing, button, tuya.valve, matter.fan, weather, wyoming.tts, wake_word, logger, cloud.tts, notify, radio_browser, duckdns, matter.update, lawn_mower, go2rtc, number, person, tuya.scene, assist_pipeline, webhook, conversation, application_credentials, backup, light, device_tracker, tuya.siren, matter.valve, xiaomi_ble.event, blueprint, motion, window, mobile_app.device_tracker, illuminance, mobile_app.sensor, backup.sensor, binary_sensor, power, matter.event, ffmpeg, tuya.binary_sensor, mobile_app.notify, remote, todo, input_text, bluetooth_adapters, input_button, tuya.select, file, water_heater, api, hacs, tuya.sensor, bluetooth, matter.button, google_generative_ai_conversation.conversation, temperature, shopping_list, usb The system is waiting for tasks: {<Task pending name='Task-169' coro=<schedule_initial_telemetry() running at /config/custom_components/matter_binding_helper/telemetry.py:413> wait_for=<Future pending cb=[Task.task_wakeup()]> cb=[set.remove()]>}[0m
+home-assistant     | [33m2026-08-02 09:11:18.093 WARNING (MainThread) [custom_components.matter_binding_helper.telemetry] Telemetry submission timed out after 30 seconds[0m
+home-assistant     | s6-rc: info: service s6rc-oneshot-runner: starting
+home-assistant     | s6-rc: info: service s6rc-oneshot-runner successfully started
+home-assistant     | s6-rc: info: service fix-attrs: starting
+home-assistant     | s6-rc: info: service fix-attrs successfully started
+home-assistant     | s6-rc: info: service legacy-cont-init: starting
+home-assistant     | s6-rc: info: service legacy-cont-init successfully started
+home-assistant     | s6-rc: info: service legacy-services: starting
+home-assistant     | services-up: info: copying legacy longrun home-assistant (no readiness notification)
+home-assistant     | s6-rc: info: service legacy-services successfully started
+home-assistant     | [33m2026-08-02 09:43:34.811 WARNING (SyncWorker_0) [homeassistant.loader] We found a custom integration matter_binding_helper which has not been tested by Home Assistant. This component might cause stability problems, be sure to disable it if you experience issues with Home Assistant[0m
+home-assistant     | [33m2026-08-02 09:43:34.813 WARNING (SyncWorker_0) [homeassistant.loader] We found a custom integration hacs which has not been tested by Home Assistant. This component might cause stability problems, be sure to disable it if you experience issues with Home Assistant[0m
+home-assistant     | [33m2026-08-02 09:43:35.165 WARNING (Recorder) [homeassistant.components.recorder.util] The system could not validate that the sqlite3 database at //config/home-assistant_v2.db was shutdown cleanly[0m
+home-assistant     | [33m2026-08-02 09:43:35.370 WARNING (Recorder) [homeassistant.components.recorder.util] Ended unfinished session (id=112 from 2026-08-02 07:05:38.956313)[0m
+home-assistant     | [33m2026-08-02 09:43:48.449 WARNING (MainThread) [tuya_device_handlers.type_information] Found invalid ENUM value `40` (<class 'str'>) for datapoint `temp_setting_quick_c` in product id `rsygyyeiyarl4urt`, expected one of `['85']`; please report this defect to Tuya support, or create a quirk at https://github.com/home-assistant-libs/tuya-device-handlers[0m
+home-assistant     | [31m2026-08-02 09:43:49.355 ERROR (MainThread) [homeassistant.components.binary_sensor] Platform tuya does not generate unique IDs. ID tuya.bfa6e41d4c495df7fcbntlpir already exists - ignoring binary_sensor.outdoor_pir_ruch[0m
+home-assistant     | [31m2026-08-02 09:43:49.355 ERROR (MainThread) [homeassistant.components.binary_sensor] Platform tuya does not generate unique IDs. ID tuya.bfa6e41d4c495df7fcbntltemper_alarm already exists - ignoring binary_sensor.outdoor_pir_tamper[0m
+home-assistant     | [31m2026-08-02 09:43:49.356 ERROR (MainThread) [homeassistant.components.event] Platform tuya does not generate unique IDs. ID tuya.bfa082cab5383c415dpbodswitch_mode1 already exists - ignoring event.pilot_4_button_1[0m
+home-assistant     | [31m2026-08-02 09:43:49.356 ERROR (MainThread) [homeassistant.components.event] Platform tuya does not generate unique IDs. ID tuya.bfa082cab5383c415dpbodswitch_mode2 already exists - ignoring event.pilot_4_button_2[0m
+home-assistant     | [31m2026-08-02 09:43:49.356 ERROR (MainThread) [homeassistant.components.event] Platform tuya does not generate unique IDs. ID tuya.bfa082cab5383c415dpbodswitch_mode3 already exists - ignoring event.pilot_4_button_3[0m
+home-assistant     | [31m2026-08-02 09:43:49.356 ERROR (MainThread) [homeassistant.components.event] Platform tuya does not generate unique IDs. ID tuya.bfa082cab5383c415dpbodswitch_mode4 already exists - ignoring event.pilot_4_button_4[0m
+home-assistant     | [31m2026-08-02 09:43:49.357 ERROR (MainThread) [homeassistant.components.light] Platform tuya does not generate unique IDs. ID tuya.818311078cce4ee17d82switch_led already exists - ignoring light.lamp[0m
+home-assistant     | [31m2026-08-02 09:43:49.357 ERROR (MainThread) [homeassistant.components.light] Platform tuya does not generate unique IDs. ID tuya.bfecdbc167d2175517xbfyswitch_led already exists - ignoring light.light_1[0m
+home-assistant     | [31m2026-08-02 09:43:49.357 ERROR (MainThread) [homeassistant.components.light] Platform tuya does not generate unique IDs. ID tuya.bf463dfdfa1b632a72oy5uswitch_led already exists - ignoring light.light_2[0m
+home-assistant     | [31m2026-08-02 09:43:49.357 ERROR (MainThread) [homeassistant.components.light] Platform tuya does not generate unique IDs. ID tuya.bf5ff250f6b4f8dbbb3xrrswitch_led already exists - ignoring light.light_3[0m
+home-assistant     | [31m2026-08-02 09:43:49.357 ERROR (MainThread) [homeassistant.components.light] Platform tuya does not generate unique IDs. ID tuya.bf6905b7345eb7b8adx1j1switch_led already exists - ignoring light.outdoor[0m
+home-assistant     | [31m2026-08-02 09:43:49.357 ERROR (MainThread) [homeassistant.components.number] Platform tuya does not generate unique IDs. ID tuya.bff26b92e177232b45neaytemp_set already exists - ignoring number.czajnik_temperatura[0m
+home-assistant     | [31m2026-08-02 09:43:49.357 ERROR (MainThread) [homeassistant.components.number] Platform tuya does not generate unique IDs. ID tuya.bff26b92e177232b45neaytemp_set_f already exists - ignoring number.czajnik_temperatura_2[0m
+home-assistant     | [31m2026-08-02 09:43:49.357 ERROR (MainThread) [homeassistant.components.number] Platform tuya does not generate unique IDs. ID tuya.bff26b92e177232b45neaytemp_boiling_c already exists - ignoring number.czajnik_temperature_after_boiling[0m
+zigbee2mqtt        | [2026-08-02 09:43:41] [32minfo[39m: 	z2m:mqtt: MQTT publish: topic 'homeassistant/button/1221051039810110150109113116116_0x00124b0024c6c0ae/restart/config', payload '{"availability":[{"topic":"zigbee2mqtt/bridge/state","value_template":"{{ value_json.state }}"}],"availability_mode":"all","command_topic":"zigbee2mqtt/bridge/request/restart","default_entity_id":"button.zigbee2mqtt_bridge_restart","device":{"hw_version":"ZStack3x0 20250321","identifiers":["zigbee2mqtt_bridge_0x00124b0024c6c0ae"],"manufacturer":"Zigbee2MQTT","model":"Bridge","name":"Zigbee2MQTT Bridge","sw_version":"2.12.1"},"device_class":"restart","name":"Restart","object_id":"zigbee2mqtt_bridge_restart","origin":{"name":"Zigbee2MQTT","sw":"2.12.1","url":"https://www.zigbee2mqtt.io"},"payload_press":"","unique_id":"bridge_0x00124b0024c6c0ae_restart_zigbee2mqtt"}'
+zigbee2mqtt        | [2026-08-02 09:43:41] [32minfo[39m: 	z2m:mqtt: MQTT publish: topic 'homeassistant/select/1221051039810110150109113116116_0x00124b0024c6c0ae/log_level/config', payload '{"availability":[{"topic":"zigbee2mqtt/bridge/state","value_template":"{{ value_json.state }}"}],"availability_mode":"all","command_template":"{\"options\": {\"advanced\": {\"log_level\": \"{{ value }}\" } } }","command_topic":"zigbee2mqtt/bridge/request/options","default_entity_id":"select.zigbee2mqtt_bridge_log_level","device":{"hw_version":"ZStack3x0 20250321","identifiers":["zigbee2mqtt_bridge_0x00124b0024c6c0ae"],"manufacturer":"Zigbee2MQTT","model":"Bridge","name":"Zigbee2MQTT Bridge","sw_version":"2.12.1"},"entity_category":"config","name":"Log level","object_id":"zigbee2mqtt_bridge_log_level","options":["error","warning","info","debug"],"origin":{"name":"Zigbee2MQTT","sw":"2.12.1","url":"https://www.zigbee2mqtt.io"},"state_topic":"zigbee2mqtt/bridge/info","unique_id":"bridge_0x00124b0024c6c0ae_log_level_zigbee2mqtt","value_template":"{{ value_json.log_level | lower }}"}'
+zigbee2mqtt        | [2026-08-02 09:43:41] [32minfo[39m: 	z2m:mqtt: MQTT publish: topic 'homeassistant/sensor/1221051039810110150109113116116_0x00124b0024c6c0ae/version/config', payload '{"availability":[{"topic":"zigbee2mqtt/bridge/state","value_template":"{{ value_json.state }}"}],"availability_mode":"all","default_entity_id":"sensor.zigbee2mqtt_bridge_version","device":{"hw_version":"ZStack3x0 20250321","identifiers":["zigbee2mqtt_bridge_0x00124b0024c6c0ae"],"manufacturer":"Zigbee2MQTT","model":"Bridge","name":"Zigbee2MQTT Bridge","sw_version":"2.12.1"},"entity_category":"diagnostic","icon":"mdi:zigbee","name":"Version","object_id":"zigbee2mqtt_bridge_version","origin":{"name":"Zigbee2MQTT","sw":"2.12.1","url":"https://www.zigbee2mqtt.io"},"state_topic":"zigbee2mqtt/bridge/info","unique_id":"bridge_0x00124b0024c6c0ae_version_zigbee2mqtt","value_template":"{{ value_json.version }}"}'
+zigbee2mqtt        | [2026-08-02 09:43:41] [32minfo[39m: 	z2m:mqtt: MQTT publish: topic 'homeassistant/sensor/1221051039810110150109113116116_0x00124b0024c6c0ae/coordinator_version/config', payload '{"availability":[{"topic":"zigbee2mqtt/bridge/state","value_template":"{{ value_json.state }}"}],"availability_mode":"all","default_entity_id":"sensor.zigbee2mqtt_bridge_coordinator_version","device":{"hw_version":"ZStack3x0 20250321","identifiers":["zigbee2mqtt_bridge_0x00124b0024c6c0ae"],"manufacturer":"Zigbee2MQTT","model":"Bridge","name":"Zigbee2MQTT Bridge","sw_version":"2.12.1"},"enabled_by_default":false,"entity_category":"diagnostic","icon":"mdi:chip","name":"Coordinator version","object_id":"zigbee2mqtt_bridge_coordinator_version","origin":{"name":"Zigbee2MQTT","sw":"2.12.1","url":"https://www.zigbee2mqtt.io"},"state_topic":"zigbee2mqtt/bridge/info","unique_id":"bridge_0x00124b0024c6c0ae_coordinator_version_zigbee2mqtt","value_template":"{{ value_json.coordinator.meta.revision }}"}'
+zigbee2mqtt        | [2026-08-02 09:43:41] [32minfo[39m: 	z2m:mqtt: MQTT publish: topic 'homeassistant/sensor/1221051039810110150109113116116_0x00124b0024c6c0ae/network_map/config', payload '{"availability":[{"topic":"zigbee2mqtt/bridge/state","value_template":"{{ value_json.state }}"}],"availability_mode":"all","default_entity_id":"sensor.zigbee2mqtt_bridge_network_map","device":{"hw_version":"ZStack3x0 20250321","identifiers":["zigbee2mqtt_bridge_0x00124b0024c6c0ae"],"manufacturer":"Zigbee2MQTT","model":"Bridge","name":"Zigbee2MQTT Bridge","sw_version":"2.12.1"},"enabled_by_default":false,"entity_category":"diagnostic","json_attributes_template":"{{ value_json.data.value | tojson }}","json_attributes_topic":"zigbee2mqtt/bridge/response/networkmap","name":"Network map","object_id":"zigbee2mqtt_bridge_network_map","origin":{"name":"Zigbee2MQTT","sw":"2.12.1","url":"https://www.zigbee2mqtt.io"},"state_topic":"zigbee2mqtt/bridge/response/networkmap","unique_id":"bridge_0x00124b0024c6c0ae_network_map_zigbee2mqtt","value_template":"{{ now().strftime('%Y-%m-%d %H:%M:%S') }}"}'
+zigbee2mqtt        | [2026-08-02 09:43:41] [32minfo[39m: 	z2m:mqtt: MQTT publish: topic 'homeassistant/switch/1221051039810110150109113116116_0x00124b0024c6c0ae/permit_join/config', payload '{"availability":[{"topic":"zigbee2mqtt/bridge/state","value_template":"{{ value_json.state }}"}],"availability_mode":"all","command_topic":"zigbee2mqtt/bridge/request/permit_join","default_entity_id":"switch.zigbee2mqtt_bridge_permit_join","device":{"hw_version":"ZStack3x0 20250321","identifiers":["zigbee2mqtt_bridge_0x00124b0024c6c0ae"],"manufacturer":"Zigbee2MQTT","model":"Bridge","name":"Zigbee2MQTT Bridge","sw_version":"2.12.1"},"icon":"mdi:human-greeting-proximity","name":"Permit join","object_id":"zigbee2mqtt_bridge_permit_join","origin":{"name":"Zigbee2MQTT","sw":"2.12.1","url":"https://www.zigbee2mqtt.io"},"payload_off":"{\"time\": 0}","payload_on":"{\"time\": 254}","state_off":"false","state_on":"true","state_topic":"zigbee2mqtt/bridge/info","unique_id":"bridge_0x00124b0024c6c0ae_permit_join_zigbee2mqtt","value_template":"{{ value_json.permit_join | lower }}"}'
+zigbee2mqtt        | [2026-08-02 09:53:36] [32minfo[39m: 	z2m:mqtt: MQTT publish: topic 'zigbee2mqtt/bridge/health', payload '{"response_time":1785657216393,"os":{"load_average":[0.26,0.23,0.16],"memory_used_mb":3541.45,"memory_percent":22.3047},"process":{"uptime_sec":606,"memory_used_mb":98.86,"memory_percent":0.6227},"mqtt":{"connected":true,"queued":0,"published":24,"received":0},"devices":{}}'
+zigbee2mqtt        | [2026-08-02 10:03:36] [32minfo[39m: 	z2m:mqtt: MQTT publish: topic 'zigbee2mqtt/bridge/health', payload '{"response_time":1785657816393,"os":{"load_average":[2.2,1.58,0.9],"memory_used_mb":5511.02,"memory_percent":34.7095},"process":{"uptime_sec":1206,"memory_used_mb":98.99,"memory_percent":0.6234},"mqtt":{"connected":true,"queued":0,"published":26,"received":0},"devices":{}}'
+zigbee2mqtt        | [2026-08-02 10:13:36] [32minfo[39m: 	z2m:mqtt: MQTT publish: topic 'zigbee2mqtt/bridge/health', payload '{"response_time":1785658416394,"os":{"load_average":[0.27,0.38,0.56],"memory_used_mb":5611.56,"memory_percent":35.3427},"process":{"uptime_sec":1806,"memory_used_mb":99.02,"memory_percent":0.6236},"mqtt":{"connected":true,"queued":0,"published":28,"received":0},"devices":{}}'
+home-assistant     | [31m2026-08-02 09:43:49.357 ERROR (MainThread) [homeassistant.components.number] Platform tuya does not generate unique IDs. ID tuya.bff26b92e177232b45neaytemp_boiling_f already exists - ignoring number.czajnik_temperature_after_boiling_2[0m
+home-assistant     | [31m2026-08-02 09:43:49.357 ERROR (MainThread) [homeassistant.components.number] Platform tuya does not generate unique IDs. ID tuya.bff26b92e177232b45neaywarm_time already exists - ignoring number.czajnik_heat_preservation_time[0m
+home-assistant     | [31m2026-08-02 09:43:49.358 ERROR (MainThread) [homeassistant.components.select] Platform tuya does not generate unique IDs. ID tuya.bfe730e72f5fff7b81leoxrelay_status already exists - ignoring select.video_power_on_behavior[0m
+home-assistant     | [31m2026-08-02 09:43:49.358 ERROR (MainThread) [homeassistant.components.select] Platform tuya does not generate unique IDs. ID tuya.bfe730e72f5fff7b81leoxlight_mode already exists - ignoring select.video_indicator_light_mode[0m
+home-assistant     | [31m2026-08-02 09:43:49.358 ERROR (MainThread) [homeassistant.components.select] Platform tuya does not generate unique IDs. ID tuya.bf73d82bd38a4f78fewwcvrelay_status already exists - ignoring select.game_station_power_on_behavior[0m
+home-assistant     | [31m2026-08-02 09:43:49.358 ERROR (MainThread) [homeassistant.components.select] Platform tuya does not generate unique IDs. ID tuya.bf73d82bd38a4f78fewwcvlight_mode already exists - ignoring select.game_station_indicator_light_mode[0m
+home-assistant     | [31m2026-08-02 09:43:49.358 ERROR (MainThread) [homeassistant.components.select] Platform tuya does not generate unique IDs. ID tuya.bff26b92e177232b45neaytemp_setting_quick_c already exists - ignoring select.czajnik_quick_heat_temperature[0m
+home-assistant     | [31m2026-08-02 09:43:49.358 ERROR (MainThread) [homeassistant.components.select] Platform tuya does not generate unique IDs. ID tuya.bff26b92e177232b45neaywork_type already exists - ignoring select.czajnik_work_mode[0m
+home-assistant     | [31m2026-08-02 09:43:49.359 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.70338414807d3a03d60dcur_current already exists - ignoring sensor.common_bed_natezenie_pradu[0m
+home-assistant     | [31m2026-08-02 09:43:49.359 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.70338414807d3a03d60dcur_power already exists - ignoring sensor.common_bed_moc[0m
+home-assistant     | [31m2026-08-02 09:43:49.359 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.70338414807d3a03d60dcur_voltage already exists - ignoring sensor.common_bed_napiecie[0m
+home-assistant     | [31m2026-08-02 09:43:49.359 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.70338414807d3a03d60dadd_ele already exists - ignoring sensor.common_bed_total_energy[0m
+home-assistant     | [31m2026-08-02 09:43:49.359 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.22301378c4dd573a2b61cur_current already exists - ignoring sensor.new_komp_natezenie_pradu[0m
+home-assistant     | [31m2026-08-02 09:43:49.360 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.22301378c4dd573a2b61cur_power already exists - ignoring sensor.new_komp_moc[0m
+home-assistant     | [31m2026-08-02 09:43:49.360 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.22301378c4dd573a2b61cur_voltage already exists - ignoring sensor.new_komp_napiecie[0m
+home-assistant     | [31m2026-08-02 09:43:49.360 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.22301378c4dd573a2b61add_ele already exists - ignoring sensor.new_komp_total_energy[0m
+home-assistant     | [31m2026-08-02 09:43:49.360 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.bf4a4f888198dc4078e0n9bright_state already exists - ignoring sensor.lightsensor_luminosity[0m
+home-assistant     | [31m2026-08-02 09:43:49.360 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.bf4a4f888198dc4078e0n9bright_value already exists - ignoring sensor.lightsensor_natezenie_oswietlenia[0m
+home-assistant     | [31m2026-08-02 09:43:49.360 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.bfa6e41d4c495df7fcbntlbattery_percentage already exists - ignoring sensor.outdoor_pir_bateria[0m
+home-assistant     | [31m2026-08-02 09:43:49.360 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.bfe730e72f5fff7b81leoxcur_current already exists - ignoring sensor.video_natezenie_pradu[0m
+home-assistant     | [31m2026-08-02 09:43:49.360 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.bfe730e72f5fff7b81leoxcur_power already exists - ignoring sensor.video_moc[0m
+home-assistant     | [31m2026-08-02 09:43:49.360 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.bfe730e72f5fff7b81leoxcur_voltage already exists - ignoring sensor.video_napiecie[0m
+home-assistant     | [31m2026-08-02 09:43:49.360 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.bfe730e72f5fff7b81leoxadd_ele already exists - ignoring sensor.salon_litlle_total_energy[0m
+home-assistant     | [31m2026-08-02 09:43:49.360 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.bfa082cab5383c415dpbodbattery_percentage already exists - ignoring sensor.pilot_4_bateria[0m
+home-assistant     | [31m2026-08-02 09:43:49.361 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.bf73d82bd38a4f78fewwcvcur_current already exists - ignoring sensor.game_station_natezenie_pradu[0m
+home-assistant     | [31m2026-08-02 09:43:49.361 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.bf73d82bd38a4f78fewwcvcur_power already exists - ignoring sensor.game_station_moc[0m
+home-assistant     | [31m2026-08-02 09:43:49.361 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.bf73d82bd38a4f78fewwcvcur_voltage already exists - ignoring sensor.game_station_napiecie[0m
+home-assistant     | [31m2026-08-02 09:43:49.361 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.bf73d82bd38a4f78fewwcvadd_ele already exists - ignoring sensor.game_station_total_energy[0m
+home-assistant     | [31m2026-08-02 09:43:49.361 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.bff26b92e177232b45neaytemp_current already exists - ignoring sensor.czajnik_current_temperature[0m
+home-assistant     | [31m2026-08-02 09:43:49.361 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.bff26b92e177232b45neaytemp_current_f already exists - ignoring sensor.czajnik_current_temperature_2[0m
+home-assistant     | [31m2026-08-02 09:43:49.362 ERROR (MainThread) [homeassistant.components.sensor] Platform tuya does not generate unique IDs. ID tuya.bff26b92e177232b45neaystatus already exists - ignoring sensor.czajnik_status[0m
+home-assistant     | [31m2026-08-02 09:43:49.362 ERROR (MainThread) [homeassistant.components.switch] Platform tuya does not generate unique IDs. ID tuya.70338414807d3a03d60dswitch_1 already exists - ignoring switch.common_bed_socket_1[0m
+home-assistant     | [31m2026-08-02 09:43:49.362 ERROR (MainThread) [homeassistant.components.switch] Platform tuya does not generate unique IDs. ID tuya.22301378c4dd573a2b61switch_1 already exists - ignoring switch.new_komp_socket_1[0m
+home-assistant     | [31m2026-08-02 09:43:49.362 ERROR (MainThread) [homeassistant.components.switch] Platform tuya does not generate unique IDs. ID tuya.bfe730e72f5fff7b81leoxchild_lock already exists - ignoring switch.video_blokada_przed_dziecmi[0m
+home-assistant     | [31m2026-08-02 09:43:49.362 ERROR (MainThread) [homeassistant.components.switch] Platform tuya does not generate unique IDs. ID tuya.bfe730e72f5fff7b81leoxswitch_1 already exists - ignoring switch.video_socket_1[0m
+home-assistant     | [31m2026-08-02 09:43:49.362 ERROR (MainThread) [homeassistant.components.switch] Platform tuya does not generate unique IDs. ID tuya.bf73d82bd38a4f78fewwcvchild_lock already exists - ignoring switch.game_station_blokada_przed_dziecmi[0m
+home-assistant     | [31m2026-08-02 09:43:49.362 ERROR (MainThread) [homeassistant.components.switch] Platform tuya does not generate unique IDs. ID tuya.bf73d82bd38a4f78fewwcvswitch_1 already exists - ignoring switch.game_station_socket_1[0m
+home-assistant     | [31m2026-08-02 09:43:49.362 ERROR (MainThread) [homeassistant.components.switch] Platform tuya does not generate unique IDs. ID tuya.bff26b92e177232b45neaystart already exists - ignoring switch.czajnik_start[0m
+home-assistant     | [31m2026-08-02 09:43:49.362 ERROR (MainThread) [homeassistant.components.switch] Platform tuya does not generate unique IDs. ID tuya.bff26b92e177232b45neaywarm already exists - ignoring switch.czajnik_heat_preservation[0m
+home-assistant     | [31m2026-08-02 09:43:49.505 ERROR (MainThread) [homeassistant.components.scene] Platform tuya does not generate unique IDs. ID tysJYCXWCwfwIZclY2P already exists - ignoring scene.lights_off[0m
+home-assistant     | [31m2026-08-02 09:43:49.505 ERROR (MainThread) [homeassistant.components.scene] Platform tuya does not generate unique IDs. ID tys9uP6FNWsVbA305LY already exists - ignoring scene.hot_water[0m
+home-assistant     | [31m2026-08-02 09:43:49.506 ERROR (MainThread) [homeassistant.components.scene] Platform tuya does not generate unique IDs. ID tysyA7kYA5EF8HIlDrD already exists - ignoring scene.return[0m
+home-assistant     | [31m2026-08-02 09:43:49.506 ERROR (MainThread) [homeassistant.components.scene] Platform tuya does not generate unique IDs. ID tysUhiVX2B27PaOkxz7 already exists - ignoring scene.exit[0m
+home-assistant     | [31m2026-08-02 09:43:49.506 ERROR (MainThread) [homeassistant.components.scene] Platform tuya does not generate unique IDs. ID tysMrnRsSMAAd89JKYc already exists - ignoring scene.light_on[0m
+home-assistant     | [31m2026-08-02 09:43:49.506 ERROR (MainThread) [homeassistant.components.scene] Platform tuya does not generate unique IDs. ID tysPAfGIULc3MbeZ3c8 already exists - ignoring scene.turn_off_all_lights[0m
+home-assistant     | [31m2026-08-02 09:43:49.506 ERROR (MainThread) [homeassistant.components.scene] Platform tuya does not generate unique IDs. ID tysl0ZdgcwL9ESVnRQ0 already exists - ignoring scene.small_lights_off[0m
+home-assistant     | [31m2026-08-02 09:43:49.506 ERROR (MainThread) [homeassistant.components.scene] Platform tuya does not generate unique IDs. ID tysErXO0s5zaQaTp7qE already exists - ignoring scene.back_to[0m
+home-assistant     | [31m2026-08-02 09:43:49.507 ERROR (MainThread) [homeassistant.components.scene] Platform tuya does not generate unique IDs. ID tys22honcgaKogZ5Sf7 already exists - ignoring scene.game_stations_on[0m
+home-assistant     | [31m2026-08-02 09:43:49.507 ERROR (MainThread) [homeassistant.components.scene] Platform tuya does not generate unique IDs. ID tys8iSZhrGWV87WA2Lc already exists - ignoring scene.main_lights_off[0m
+home-assistant     | [31m2026-08-02 09:43:49.507 ERROR (MainThread) [homeassistant.components.scene] Platform tuya does not generate unique IDs. ID tysKL8dW1c4OdwoIwYR already exists - ignoring scene.main_lights_on[0m
+home-assistant     | [31m2026-08-02 09:43:49.507 ERROR (MainThread) [homeassistant.components.scene] Platform tuya does not generate unique IDs. ID tysrRMOIGQ3VAbTW4Ex already exists - ignoring scene.all_off[0m
+home-assistant     | [31m2026-08-02 09:43:49.507 ERROR (MainThread) [homeassistant.components.scene] Platform tuya does not generate unique IDs. ID tysS8JR0A4jzJ8kCqhr already exists - ignoring scene.timer_start[0m
+home-assistant     | [31m2026-08-02 09:43:49.507 ERROR (MainThread) [homeassistant.components.scene] Platform tuya does not generate unique IDs. ID tysrdafnJVPATcycWao already exists - ignoring scene.games_station_off[0m
