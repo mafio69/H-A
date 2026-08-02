@@ -15,6 +15,10 @@ services:
       - mariadb
       - zigbee2mqtt
       - eclipse-mosquitto
+      - wyoming-piper
+      - wyoming-whisper
+      - duplicati
+
   matter-server:
     container_name: matter-server
     image: ghcr.io/home-assistant-libs/python-matter-server:stable
@@ -22,7 +26,8 @@ services:
     user: "${LOCAL_USER}:${LOCAL_USER}"
     network_mode: host
     volumes:
-      - ./config/matter-server:/data
+      - matter-server-data:/data
+
   # MariaDb
   mariadb:
     container_name: mariadb
@@ -46,8 +51,10 @@ services:
     network_mode: host
     volumes:
       - ./config/mosquitto/mosquitto.conf:/mosquitto/config/mosquitto.conf
+    ports:
+      - "1883:1883"
+      - "8883:8883"
 
-  # zigbee2mqtt
   # zigbee2mqtt
   zigbee2mqtt:
     container_name: zigbee2mqtt
@@ -78,8 +85,7 @@ services:
     ports:
       - "8443:8443"
     command: code-server --auth password --port 8443 --disable-telemetry /home/coder/project
-    # Wyoming Piper - Text-to-Speech (TTS)
-    # Wyoming Piper - Text-to-Speech (TTS)
+
     # Wyoming Piper - Text-to-Speech (TTS)
   wyoming-piper:
     image: rhasspy/wyoming-piper:latest
@@ -109,6 +115,7 @@ services:
       - small
       - --language
       - pl
+
   # Duplicati - Backup solution
   duplicati:
     image: linuxserver/duplicati:latest
@@ -125,3 +132,19 @@ services:
       - .:/source:ro
     ports:
       - "8200:8200"
+  portainer:
+    image: portainer/portainer-ce:lts
+    container_name: portainer
+    ports:
+      - "${PORTAINER_PORT:-9090}:9000"
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - portainer_data:/data
+    networks:
+      - devbox-net
+    restart: unless-stopped
+
+volumes:
+  matter-server-data:
+    external: true
+  portainer_data:
