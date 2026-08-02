@@ -1,34 +1,30 @@
-config/home-assistant/
-config/zigbee2mqtt/log/
-store/mariadb/
-.idea
-# secrets / local env
-.env
-.env.save
-docker-run.sh
-*.log
-# zigbee2mqtt runtime state, backups & migration logs (contain network keys)
-config/zigbee2mqtt/database.db
-config/zigbee2mqtt/database.db.tmp.*
-config/zigbee2mqtt/state.json
-config/zigbee2mqtt/coordinator_backup.json
-config/zigbee2mqtt/configuration_backup_v*.yaml
-config/zigbee2mqtt/migration-*.log
 
-# code-server runtime data
-store/coder/
-
-# Wyoming models (large binaries, downloaded on demand)
-wyoming-data/
-config/matter-server/
-
-# compose backups / stray files
-docker-compose.yaml.bak*
-*.png
-
-*.json
 !.eslintrc.json
 !composer.json
 !package.json
-
-
+# Runtime data and downloaded local AI models
+# Wyoming models (large binaries, downloaded on demand)
+# code-server runtime data
+# compose backups / stray files
+# secrets / local env
+# zigbee2mqtt runtime state, backups & migration logs (contain network keys)
+*.json
+*.log
+*.png
+.env
+.env.save
+.idea
+config/home-assistant/
+config/matter-server/
+config/zigbee2mqtt/configuration_backup_v*.yaml
+config/zigbee2mqtt/coordinator_backup.json
+config/zigbee2mqtt/database.db
+config/zigbee2mqtt/database.db.tmp.*
+config/zigbee2mqtt/log/
+config/zigbee2mqtt/migration-*.log
+config/zigbee2mqtt/state.json
+docker-compose.yaml.bak*
+docker-run.sh
+store/coder/
+store/mariadb/
+wyoming-data/
