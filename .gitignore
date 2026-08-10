@@ -28,3 +28,4 @@ docker-run.sh
 store/coder/
 store/mariadb/
 wyoming-data/
+/.env.tmp

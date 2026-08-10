@@ -8,16 +8,19 @@ services:
       - /etc/localtime:/etc/localtime:ro
       - /run/dbus:/run/dbus:ro
     restart: unless-stopped
-    user: "${LOCAL_USER}:${LOCAL_USER}"
+
     network_mode: host
     privileged: true
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
     depends_on:
       - mariadb
       - zigbee2mqtt
       - eclipse-mosquitto
       - wyoming-piper
       - wyoming-whisper
-      - duplicati
+
 
   matter-server:
     container_name: matter-server
@@ -51,9 +54,7 @@ services:
     network_mode: host
     volumes:
       - ./config/mosquitto/mosquitto.conf:/mosquitto/config/mosquitto.conf
-    ports:
-      - "1883:1883"
-      - "8883:8883"
+
 
   # zigbee2mqtt
   zigbee2mqtt:
@@ -61,15 +62,16 @@ services:
     image: koenkk/zigbee2mqtt:latest
     restart: unless-stopped
     user: "${LOCAL_USER}:${LOCAL_USER}"
+    group_add:
+      - "20"
     network_mode: host
     environment:
       - TZ=Europe/Warsaw
     volumes:
       - ./config/zigbee2mqtt:/app/data
-      - /run/udev:/run/udev:ro 
+      - /run/udev:/run/udev:ro
     devices:
       - /dev/serial/by-id/usb-ITead_Sonoff_Zigbee_3.0_USB_Dongle_Plus_828c470f3c98ec118e20a3d044d80d13-if00-port0:/dev/ttyUSB0
-    privileged: true
 
   # Visual Studio code
   vscode:
@@ -115,6 +117,8 @@ services:
       - small
       - --language
       - pl
+      - --beam-size
+      - "1"
 
   # Duplicati - Backup solution
   duplicati:
@@ -142,7 +146,32 @@ services:
       - portainer_data:/data
     restart: unless-stopped
 
+
+  # MediaMTX - RTSP server for camera streams
+  mediamtx:
+    image: bluenviron/mediamtx:latest
+    container_name: mediamtx
+    restart: unless-stopped
+    network_mode: host
+    volumes:
+      - ./config/mediamtx/mediamtx.yml:/mediamtx.yml
+    # devices:
+    #  - /dev/video0:/dev/video0
+
+  # ESPHome - zarządzanie kostkami ESP (np. asystent głosowy)
+  esphome:
+    container_name: esphome
+    image: ghcr.io/esphome/esphome:latest
+    restart: unless-stopped
+    network_mode: host
+    privileged: true
+    environment:
+      - TZ=Europe/Warsaw
+    volumes:
+      - ./config/esphome:/config
+      - /etc/localtime:/etc/localtime:ro
+      - /dev:/dev
+
 volumes:
   matter-server-data:
-    external: true
   portainer_data:

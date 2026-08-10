@@ -1,0 +1,182 @@
+esphome:
+  name: atom-cam
+  friendly_name: Atom CAM Voice
+
+esp32:
+  board: esp32-s3-devkitc-1
+  variant: esp32s3
+  flash_size: 8MB
+  cpu_frequency: 240MHz
+  framework:
+    type: esp-idf
+    sdkconfig_options:
+      CONFIG_ESP32S3_DEFAULT_CPU_FREQ_240: "y"
+      CONFIG_ESP32S3_DATA_CACHE_64KB: "y"
+      CONFIG_ESP32S3_DATA_CACHE_LINE_64B: "y"
+
+logger:
+  level: INFO
+
+api:
+  encryption:
+    key: "5fn+M94nA155UTMW3tNegy+9T8jzet1MxGUW9cOj+ts="
+
+ota:
+  - platform: esphome
+
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+  ap:
+    ssid: Atom-Cam Fallback Hotspot
+    password: "zmien_mnie_szybko"
+
+captive_portal:
+
+psram:
+  mode: octal
+  speed: 80MHz
+
+external_components:
+  - source: github://m5stack/esphome-yaml/components@main
+    components: [es8311, pi4ioe5v6408, early_init]
+    refresh: 1d
+
+# Wylacz zasilanie kamery (GPIO18 LOW) — oszczedza PSRAM dla audio
+early_init:
+  id: disable_cam_power
+  pins:
+    - pin:
+        number: GPIO18
+      level: false
+  delay: 100ms
+
+# I2C Echo Base (ES8311 + PI4IOE5V6408)
+i2c:
+  - id: ext_bus
+    sda: GPIO38
+    scl: GPIO39
+    scan: true
+  - id: bsp_bus
+    sda:
+      number: GPIO45
+      ignore_strapping_warning: true
+    scl:
+      number: GPIO0
+      ignore_strapping_warning: true
+    scan: true
+
+# Expander GPIO na Echo Base (zelze wzmacniacza NS4150B)
+pi4ioe5v6408:
+  - id: pi4ioe_hub
+    i2c_id: ext_bus
+    address: 0x43
+
+# ES8311 kodek audio (DAC dla glosnika)
+audio_dac:
+  - platform: es8311
+    id: es8311_dac
+    i2c_id: ext_bus
+    bits_per_sample: 16bit
+    sample_rate: 48000
+    use_microphone: false
+    use_mclk: false
+
+# I2S — oficjalne piny M5Stack (NIE GPIO38/39/40/41!)
+i2s_audio:
+  - id: i2s_audio_bus
+    i2s_lrclk_pin: GPIO6
+    i2s_bclk_pin: GPIO8
+
+microphone:
+  - platform: i2s_audio
+    id: echo_microphone
+    i2s_audio_id: i2s_audio_bus
+    i2s_din_pin: GPIO7
+    adc_type: external
+    pdm: false
+    sample_rate: 16000
+    bits_per_sample: 16bit
+
+speaker:
+  - platform: i2s_audio
+    id: echo_speaker
+    i2s_audio_id: i2s_audio_bus
+    i2s_dout_pin: GPIO5
+    dac_type: external
+    audio_dac: es8311_dac
+    sample_rate: 48000
+    channel: left
+
+switch:
+  # Wzmacniacz NS4150B sprawdzajacy czy glosnik dziala (przez PI4IOE pin 0)
+  - platform: gpio
+    name: Speaker Enable
+    pin:
+      pi4ioe5v6408: pi4ioe_hub
+      number: 0
+      mode:
+        output: true
+    icon: "mdi:volume-high"
+    restore_mode: RESTORE_DEFAULT_ON
+
+  - platform: template
+    name: Mute Microphone
+    id: mic_mute
+    icon: "mdi:microphone-off"
+    optimistic: true
+    restore_mode: RESTORE_DEFAULT_OFF
+    entity_category: config
+    on_turn_off:
+      - microphone.unmute:
+    on_turn_on:
+      - microphone.mute:
+
+# IR na poprawnym pinie GPIO47 (NIE GPIO4 — to pin kamery Y6!)
+remote_transmitter:
+  pin: GPIO47
+  carrier_duty_percent: 50%
+
+# IMU BMI270 (akcelerometr + zyroskop) na I2C 0x68
+sensor:
+  - platform: bmi270
+    i2c_id: bsp_bus
+    address: 0x68
+    accelerometer:
+      name: "BMI270 Accelerometer"
+    gyroscope:
+      name: "BMI270 Gyroscope"
+    update_interval: 60s
+
+binary_sensor:
+  # Przycisk na AtomS3R (GPIO41) — 重置 na 10s
+  - platform: gpio
+    pin:
+      number: GPIO41
+      mode:
+        input: true
+        pull: true
+      inverted: true
+    name: "User Button"
+    on_press:
+      - logger.log: "Button pressed"
+
+# Wake word przez HA (Wyoming OpenWakeWord → hey_jarvis)
+# NIE uzywamy micro_wake_word — wykrywanie po stronie serwera
+voice_assistant:
+  id: va
+  microphone: echo_microphone
+  speaker: echo_speaker
+  use_wake_word: true
+  noise_suppression_level: 2
+  auto_gain: 31dBFS
+  volume_multiplier: 2.0
+  on_client_connected:
+    - voice_assistant.start:
+  on_client_disconnected:
+    - voice_assistant.stop:
+  on_end:
+    - delay: 500ms
+    - voice_assistant.start:
+  on_error:
+    - voice_assistant.stop:
