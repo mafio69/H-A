@@ -22,3 +22,9 @@ devices:
     friendly_name: zarowka_kuchnia
   '0x54ef44100083189b':
     friendly_name: zarowka_lazienka
+  '0x60a423fffe6cbd5c':
+    friendly_name: '0x60a423fffe6cbd5c'
+  '0x60a423fffed9ca92':
+    friendly_name: '0x60a423fffed9ca92'
+  '0x60a423fffed9cc83':
+    friendly_name: '0x60a423fffed9cc83'
