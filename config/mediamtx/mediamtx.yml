@@ -1,0 +1,5 @@
+logLevel: info
+rtspAddress: :8554
+paths:
+  webcam_c170:
+    source: publisher

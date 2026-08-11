@@ -11,3 +11,20 @@ advanced:
 frontend:
   port: 8181
 version: 5
+devices:
+  '0x00158d00091c29a4':
+    friendly_name: sensor_temp_wilgotnosc
+  '0x00158d0008f1157e':
+    friendly_name: pir_kuchnia
+  '0x00158d00083a59fc':
+    friendly_name: pir_lazienka
+  '0x00158d0007f83f96':
+    friendly_name: zarowka_kuchnia
+  '0x54ef44100083189b':
+    friendly_name: zarowka_lazienka
+  '0x60a423fffe6cbd5c':
+    friendly_name: '0x60a423fffe6cbd5c'
+  '0x60a423fffed9ca92':
+    friendly_name: '0x60a423fffed9ca92'
+  '0x60a423fffed9cc83':
+    friendly_name: '0x60a423fffed9cc83'
