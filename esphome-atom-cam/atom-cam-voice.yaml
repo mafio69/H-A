@@ -19,8 +19,7 @@ logger:
 
 api:
   encryption:
-    key: "5fn+M94nA155UTMW3tNegy+9T8jzet1MxGUW9cOj+ts="
-
+    key: !secret api_encryption_key
 ota:
   - platform: esphome
 
